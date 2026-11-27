@@ -1,0 +1,13 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"J1","Conn 1x8","PinHeader_1x08_P2.54mm_Vertical",2.540000,-6.610000,180.000000,bottom
+"D1","Rojo","LED_D5.0mm",12.500000,-7.000000,0.000000,top
+"D2","Amarillo","LED_D5.0mm",20.000000,-7.000000,0.000000,top
+"D3","Verde","LED_D5.0mm",27.500000,-7.000000,0.000000,top
+"D4","Verde PWR","LED_D5.0mm",44.000000,-27.000000,0.000000,top
+"R1","470","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",13.770000,-14.380000,-90.000000,top
+"R2","470","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",21.270000,-14.380000,-90.000000,top
+"R3","470","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",28.770000,-14.380000,-90.000000,top
+"R4","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",32.000000,-27.000000,0.000000,top
+"RV1","10k","Potentiometer_Bourns_3296W_Vertical",47.500000,-6.500000,0.000000,top
+"SW1","BTN1","SW_TH_Tactile_Omron_B3F-100x",33.500000,-16.500000,0.000000,top
+"SW2","BTN2","SW_TH_Tactile_Omron_B3F-100x",42.500000,-16.500000,0.000000,top
