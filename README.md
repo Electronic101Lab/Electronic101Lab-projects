@@ -1,0 +1,16 @@
+# Electronic101Lab — project files
+
+Free downloads for the projects on the **Electronic101Lab** YouTube channel: https://www.youtube.com/@Electronic101Lab
+
+Every project comes with the KiCad files, the Gerbers ready for a PCB fab, the bill of materials and the code.
+Click a folder, or use **Code → Download ZIP** to get everything at once.
+
+| # | Project | What it is | Status |
+|---|---|---|---|
+| 01 | [Breadboard Buddy](01-breadboard-buddy/) | 3 LEDs, 2 buttons and a trimmer that plug into a breadboard (Arduino / ESP32) | Rev. A, designed, not built yet |
+
+**License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
+Build it, change it, even sell it — just credit Electronic101Lab.
+
+*Archivos gratis de los proyectos del canal: KiCad, Gerber para fabricar, lista de partes y código. Usa
+**Code → Download ZIP** para bajar todo junto.*
