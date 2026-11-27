@@ -1,0 +1,10 @@
+Cantidad,Referencias,Descripción,Valor,Fabricante,MPN,Proveedor,PN proveedor,Estado,LCSC,Huella KiCad,Nota
+1,J1,"Header macho 1x8, 2,54 mm, THT (va por abajo, a la protoboard)",Conn 1x8,Sullins Connector Solutions,PRPC008SAAN-RC,DigiKey,35-PRPC008SAAN-RC-ND,VERIFICADO 2026-11-26,,PinHeader_1x08_P2.54mm_Vertical,
+3,R1 R2 R3,"Resistencia 470 ohm 5 % 1/4 W carbón, axial (serie de LED_R/Y/G)",470,YAGEO,CFR-25JB-52-470R,DigiKey,470QBK-ND,VERIFICADO 2026-11-26,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+1,R4,"Resistencia 1 k 5 % 1/4 W carbón, axial (LED de encendido)",1k,YAGEO,CFR-25JB-52-1K,DigiKey,1.0KQBK-ND,VERIFICADO 2026-11-26,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+1,D1,"LED rojo 5 mm difuso THT (salida LED_R)",Red,Kingbright,WP7113ID,DigiKey,754-1264-ND,NO VERIFICADO,,LED_D5.0mm,Paso de patas 2,54 mm sin confirmar en la hoja
+1,D2,"LED amarillo 5 mm difuso THT (salida LED_Y)",Yellow,Kingbright,WP7113YD,DigiKey,754-1284-ND,NO VERIFICADO,,LED_D5.0mm,Paso de patas 2,54 mm sin confirmar en la hoja
+2,D3 D4,"LED verde 5 mm difuso THT (salida LED_G y encendido)",Green,Kingbright,WP7113GD,DigiKey,754-1263-ND,NO VERIFICADO,,LED_D5.0mm,Paso de patas 2,54 mm sin confirmar en la hoja
+2,SW1 SW2,"Pulsador táctil 6x6 mm THT, SPST-NO (BTN1, BTN2)",B3F-1000,Aratas (Formerly Omron Components),B3F-1000,DigiKey,SW400-ND,VERIFICADO 2026-11-26,,SW_TH_Tactile_Omron_B3F-100x,
+1,RV1,"Trimmer 10 k multivuelta (25), ajuste superior, THT (POT)",10k,Bourns Inc.,3296W-1-103LF,DigiKey,3296W-103LF-ND,VERIFICADO 2026-11-26,,Potentiometer_Bourns_3296W_Vertical,
+1,PCB,"Placa 53 x 31 mm, 2 capas, FR-4 1,6 mm, cobre 1 oz, HASL, máscara verde, serigrafía blanca",BreadboardBuddy Rev A,JLCPCB,(fabricación a pedido),JLCPCB,,FALTA PROVEEDOR,,-,Gerbers en video/fabricacion/BreadboardBuddy_revA_gerbers.zip; no se pidió ni pagó nada
