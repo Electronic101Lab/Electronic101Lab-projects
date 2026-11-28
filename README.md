@@ -8,6 +8,7 @@ Click a folder, or use **Code → Download ZIP** to get everything at once.
 | # | Project | What it is | Status |
 |---|---|---|---|
 | 01 | [Breadboard Buddy](01-breadboard-buddy/) | 3 LEDs, 2 buttons and a trimmer that plug into a breadboard (Arduino / ESP32) | Rev. A, designed, not built yet |
+| 02 | [Hello World with Arduino Uno](02-hello-world-uno/) | Blink, chaser and fade on the Breadboard Buddy LEDs | Code compiled; board not built yet |
 
 **License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
 Build it, change it, even sell it — just credit Electronic101Lab.
