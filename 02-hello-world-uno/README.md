@@ -32,4 +32,27 @@ Compiled with arduino-cli 1.6.0, core arduino:avr 1.8.8, `--warnings all`: 0 war
 PWM on the Uno: pins 3, 5, 6, 9, 10, 11 (about 490 Hz on 9, 10 and 11). `analogWrite` on a non-PWM pin gives LOW
 below 128 and HIGH from 128.
 
+## Arduino IDE setup, step by step (`docs/ide/`)
+1. Install Arduino IDE 2 from arduino.cc and open it ([step 1](docs/ide/step_01_ide_open.png)).
+2. Plug the Uno in with a USB cable ([step 2](docs/ide/step_02_plug_in.png)).
+3. Tools > Board > Arduino AVR Boards > Arduino Uno ([step 3](docs/ide/step_03_tools_board_uno.png), [step 4](docs/ide/step_04_board_selected.png)).
+4. If the AVR core is missing: Tools > Board > Boards Manager, search "Arduino AVR Boards", INSTALL ([step 5](docs/ide/step_05_menu_boards_manager.png)).
+5. Tools > Port: pick the port that says "Arduino Uno" (clones with a CH340 chip may need its driver).
+6. File > Preferences > Compiler warnings: **All**, so the IDE tells you everything.
+7. Verify (check mark) to compile, then Upload (arrow) ([step 8](docs/ide/step_08_verify_done_compiling.png)).
+
+## Code, line by line (`docs/code/`)
+The cards from the video, with the explained lines highlighted:
+- Blink: [header](docs/code/01_Blink_header.png), [const](docs/code/01_Blink_const.png), [setup](docs/code/01_Blink_setup.png), [loop](docs/code/01_Blink_loop.png)
+- Chaser: [array](docs/code/02_Chaser_array.png), [timing](docs/code/02_Chaser_timing.png), [setup](docs/code/02_Chaser_setup.png), [loop](docs/code/02_Chaser_loop.png)
+- Fade: [const](docs/code/03_Fade_const.png), [fade in](docs/code/03_Fade_fade_in.png), [fade out](docs/code/03_Fade_fade_out.png)
+
+Good practices used: a header with the wiring, no magic numbers (`const` + UPPERCASE names), the right type
+(`int` for the fade value so it can go below 0 and above 255), 0 warnings, one change at a time, and keep your code
+on GitHub. Next step: replace `delay()` with `millis()` so the board can do two things at once.
+
+## The deal
+When the channel passes 1,000 subscribers and the video passes 1,000 likes and 500 comments, we build the real board
+in our lab and run these programs on it.
+
 **License:** code under MIT (`firmware/LICENSE`).
