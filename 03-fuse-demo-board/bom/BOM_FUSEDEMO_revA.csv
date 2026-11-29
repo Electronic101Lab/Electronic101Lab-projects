@@ -1,0 +1,21 @@
+Qty,References,Value,Manufacturer,MPN,DigiKey PN,KiCad footprint,Note
+1,BR1,ABS2,Diotec,ABS2,4878-ABS2CT-ND,Diode_Bridge_Diotec_ABS,SMD bridge rectifier 200 V 0.8 A: any polarity or AC in
+1,C1,470uF 35V,Panasonic,EEU-FR1V471,P14441-ND,CP_Radial_D10.0mm_P5.00mm,bulk capacitor on +12V
+2,C2 C4,100nF,Samsung,CL31B104KBCNNNC,1276-1017-1-ND,C_1206_3216Metric,"50 V X7R, +12V decoupling"
+1,C3,10uF,Samsung,CL31A106KBHNNNE,1276-2876-1-ND,C_1206_3216Metric,"50 V X5R, +5V output capacitor"
+1,D1,RED,Kingbright,APTR3216SURCK,754-1173-1-ND,LED_1206_3216Metric,power LED
+1,F1,T1A 250V,Schurter,0031.8201,486-1258-ND,Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,5x20 mm open fuse holder; fuse: 5x20 glass time-lag (T) 1 A 250 V
+1,F2,0.5A,Littelfuse,0466.500NR,F1454CT-ND,Fuse_1206_3216Metric,SMD 1206 fast fuse 0.5 A for the power LED branch
+1,F3,T0.5A TR5,Littelfuse,56000001009,WK6235-ND,Fuseholder_TR5_Littelfuse_No560_No460,"TR5 socket; fuse: TR5 time-lag 0.5 A (Littelfuse 372 series), protects the switched load"
+1,J1,12V IN,Phoenix Contact,1715721,277-1263-ND,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","12 V AC or DC input, 2-pole screw terminal 5.08 mm"
+1,J2,12V OUT,Phoenix Contact,1715721,277-1263-ND,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",protected 12 V output
+1,J3,5V OUT,Phoenix Contact,1715721,277-1263-ND,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",protected 5 V output
+1,J4,LOAD,Phoenix Contact,1715721,277-1263-ND,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","switched 12 V load (pin 1 +12V through F3, pin 2 to the MOSFET drain)"
+1,J5,CTRL,Sullins Connector Solutions,PRPC002SAAN-RC,35-PRPC002SAAN-RC-ND,PinHeader_1x02_P2.54mm_Vertical,logic input 3.3-5 V: HIGH turns the load on
+1,Q1,IRLZ44N,Infineon,IRLZ44NPBF,IRLZ44NPBF-ND,TO-220-3_Vertical,"logic-level N-MOSFET, low-side switch; TO-220 G-D-S = 1-2-3"
+1,R1,1k,YAGEO,RC1206FR-071KL,311-1.00KFRCT-ND,R_1206_3216Metric,LED current: (5 - 2) / 1k = 3 mA
+1,R2,100,YAGEO,RC1206FR-07100RL,311-100FRCT-ND,R_1206_3216Metric,gate resistor
+1,R3,10k,YAGEO,RC1206FR-0710KL,311-10.0KFRCT-ND,R_1206_3216Metric,gate pull-down: the load is off if CTRL floats
+1,RF1,0.5A PTC,Bourns,MF-RHT050-0,MF-RHT050-0-ND,Fuse_Bourns_MF-RHT050,"radial resettable PTC, 0.5 A hold, protects the 12 V output"
+1,RF2,0.2A PTC,Littelfuse,1210L020WR,F3350CT-ND,Fuse_1210_3225Metric,"SMD 1210 resettable PTC, 0.2 A hold, protects the 5 V output"
+1,U1,L7805,STMicroelectronics,L7805CV,497-1443-5-ND,TO-220-3_Vertical,"5 V linear regulator, TO-220 (no heatsink: keep the 5 V load under ~120 mA)"
