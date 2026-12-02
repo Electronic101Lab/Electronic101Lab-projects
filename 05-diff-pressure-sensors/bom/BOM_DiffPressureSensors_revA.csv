@@ -1,0 +1,14 @@
+Cantidad,Referencias,Valor,Fabricante,MPN,DigiKey PN,Huella KiCad,Nota
+1,C1,10uF,Samsung Electro-Mechanics,CL21A106KAYNNNE,1276-CL21A106KAYNNNECT-ND,C_0805_2012Metric,"10 uF 25 V X5R 0805, +5F input."
+2,C2 C3,1uF,Samsung Electro-Mechanics,CL05A105KA5NQNC,1276-1445-1-ND,C_0402_1005Metric,"1 uF 25 V X5R 0402, LDO input."
+2,C4 C5,100nF,Samsung Electro-Mechanics,CL05B104KO5NNNC,1276-1001-1-ND,C_0402_1005Metric,"Decoupling at U1 pin 9 (VDD), recommended in DS-0003C 7.1."
+1,FB1,100R@100MHz,Sunlord,GZ2012D101TF,,L_0805_2012Metric,"Ferrite bead 100 ohm at 100 MHz, 800 mA, 0805. JLCPCB Basic part; not stocked by DigiKey."
+2,H1 H2,M2,,,,MountingHole_2.2mm_M2,M2 hole for an enclosure bracket; the board stands on J1 (right-angle) perpendicular to the display.
+1,J1,2x16 2.54mm,Sullins Connector Solutions,PEC16DBAN,35-PEC16DBAN-ND,PinHeader_2x16_P2.54mm_Horizontal_EdgeMount_RevNum,"2x16 male header, 2.54 mm, RIGHT ANGLE (Sullins PEC16DBAN). Mates with J8 (female) of the ESP32-S3-Touch-LCD-3.5B; the sensor board stands perpendicular to the display. Through-hole, body on the TOP (component) side, facing the display centre; hand-soldered."
+1,R1,10k,UNI-ROYAL,0402WGF1002TCE,,R_0402_1005Metric,DLHR /SS pull-up: required for I2C mode. JLCPCB Basic part; not stocked by DigiKey.
+2,R2 R3,4k7,UNI-ROYAL,0402WGF4701TCE,,R_0402_1005Metric,SCL pull-up to +3.3VA (dedicated sensor bus). JLCPCB Basic part; not stocked by DigiKey.
+1,U1,ND130-SM02-R,Superior Sensor Technology,ND130-SM02-R,2232-ND130-SM02-RCT-ND,Superior_ND_SM02_HandSolder,"Differential multi-range 2-30 inH2O sensor, I2C 0x28. Custom symbol; pinout per DS-0003C 11.3. Hand-soldered (MSL 3); not placed by JLCPCB."
+1,U2,DLHR-L30G-E1BD-C-NAV8,Amphenol All Sensors,DLHR-L30G-E1BD-C-NAV8,442-1175-ND,AllSensors_DLHR_E1BD_DIP-8_W15.75mm,"Gage 0-30 inH2O sensor, I2C 0x29. Custom symbol; pinout per DS-0350 Rev C (E1BD). Hand-soldered; not placed by JLCPCB."
+1,U3,TPS7A2033PDBVR,Texas Instruments,TPS7A2033PDBVR,296-TPS7A2033PDBVRCT-ND,SOT-23-5,"3.3 V 300 mA LDO, 10 uVrms. KiCad symbol LP5907MFX-1.2: pins 1 IN, 2 GND, 3 EN, 4 NC, 5 OUT checked against TPS7A20 (SBVS338H)."
+A/R,TUBING,1/16in ID x 1/8in OD TPE,McMaster-Carr,5327N102,,,"TPE tubing for air, 1/16"" ID x 1/8"" OD. Wye-to-sensor branches: 3 in (76 mm) each, to Port B of U1 and U2 (both branches equal). Not mounted on the PCB; buy from McMaster-Carr (not DigiKey)."
+1,WYE,Barbed wye for 1/16in ID tubing,McMaster-Carr,5117K65,,,"Splits the test line to both sensors (Port B); stem barb through the enclosure side wall for the test line. Pack of 10. Buy from McMaster-Carr (not DigiKey)."
