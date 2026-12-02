@@ -1,0 +1,11 @@
+﻿Cantidad,Referencias,Descripcion,Valor,Fabricante,MPN,Proveedor,PN proveedor,Estado,LCSC,Huella KiCad,Nota,Precio unitario USD,Subtotal USD
+1,J1,1x2 2.54 mm header: pin 1 +5V,5V IN,Sullins Connector Solutions,PRPC002SAAN-RC,DigiKey,35-PRPC002SAAN-RC-ND,VERIFICADO 2026-12-01,,PinHeader_1x02_P2.54mm_Vertical,"1x2 2.54 mm header: pin 1 +5V, pin 2 GND (Arduino 5V pin or USB supply)",0.1000,0.10
+2,SW1 SW2,Input A: pressed = 1 (+5V); 6x6 mm THT tactile,A,Omron (Aratas),B3F-1000,DigiKey,SW400-ND,VERIFICADO 2026-12-01,,SW_TH_Tactile_Omron_B3F-100x,"Input A: pressed = 1 (+5V); 6x6 mm THT tactile, pads 1-1 and 2-2 joined internally",0.3500,0.70
+13,R1 R3 R6 R7 R9 R11 R12 R14 R15 R17 R18 R20 R22,input A pull-down: released = 0,10k,YAGEO,CFR-25JB-52-10K,DigiKey,13-CFR-25JB-52-10K-ND,VERIFICADO 2026-12-01,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,input A pull-down: released = 0,0.0360,0.47
+4,R2 R4 R19 R21,input A LED current,470,YAGEO,CFR-25JB-52-470R,DigiKey,470QBK-ND,VERIFICADO 2026-12-01,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"input A LED current, about 6 mA",0.1000,0.40
+2,D1 D2,Input A indicator,Yellow,Kingbright,WP7113YD,DigiKey,754-1284-ND,VERIFICADO 2026-12-01,,LED_D5.0mm,"Input A indicator, 5 mm yellow; pin 1 = K",0.2300,0.46
+5,R5 R8 R10 R13 R16,G1 pull-up (output HIGH unless both transistors conduct),1k,YAGEO,CFR-25JB-52-1K,DigiKey,1.0KQBK-ND,VERIFICADO 2026-12-01,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,G1 pull-up (output HIGH unless both transistors conduct),0.1000,0.50
+11,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10 Q11,G1,2N3904,onsemi,2N3904BU,DigiKey,2N3904FS-ND,VERIFICADO 2026-12-01,,TO-92_Inline_Wide,"G1, top transistor of the series pair",0.1790,1.97
+1,D3,CARRY output (binary 2s digit),Red,Kingbright,WP7113ID,DigiKey,754-1264-ND,VERIFICADO 2026-12-01,,LED_D5.0mm,"CARRY output (binary 2s digit), 5 mm red; pin 1 = K",0.2100,0.21
+1,D4,SUM output (binary 1s digit),Green,Kingbright,WP7113GD,DigiKey,754-1263-ND,VERIFICADO 2026-12-01,,LED_D5.0mm,"SUM output (binary 1s digit), 5 mm green; pin 1 = K",0.2300,0.23
+1,PCB,"PCB 100 x 70 mm, 2 capas FR-4 1,6 mm (5 unidades por pedido)",Rev A,JLCPCB,-,JLCPCB,-,COTIZADO 2026-12-01,,-,"web price del cotizador (2 capas FR-4, 5 unidades, opciones por defecto); desktop price $2.00 solo pidiendo desde su programa de escritorio",0.80,4.00 (5 placas)
