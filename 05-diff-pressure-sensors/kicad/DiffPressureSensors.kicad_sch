@@ -5,7 +5,7 @@
 	(uuid "3ea8bcae-d947-4a21-809d-5564f61a7a13")
 	(paper "A3")
 	(title_block
-		(title "Electronic101Lab Differential Pressure Sensors - pressure sensor board")
+		(title "Electronic101Lab - Differential Pressure Sensors")
 		(date "2026-11-18")
 		(rev "A")
 		(comment 1 "Plugs into Waveshare ESP32-S3-Touch-LCD-3.5B (J8) with a right-angle 2x16 2.54 mm header")

@@ -2,14 +2,14 @@
 	(version "E")
 	(design
 		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\05_DiffPressureSensors\\07_KiCad\\DiffPressureSensors_SensorBoard_revA_KiCad\\DiffPressureSensors.kicad_sch")
-		(date "2026-12-02T11:22:50")
+		(date "2026-12-02T11:38:59")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "Electronic101Lab Differential Pressure Sensors - pressure sensor board")
+				(title "Electronic101Lab - Differential Pressure Sensors")
 				(company)
 				(rev "A")
 				(date "2026-11-18")

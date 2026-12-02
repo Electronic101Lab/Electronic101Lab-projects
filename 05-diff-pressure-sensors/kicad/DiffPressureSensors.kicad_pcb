@@ -5526,14 +5526,14 @@
 	)
 	(footprint "e101:Electronic101Lab_Logo_10mm"
 		(layer "B.Cu")
-		(uuid "cc37736d-cc24-4f23-9d54-46dddb1a1202")
+		(uuid "5e716e0c-ab8a-4f98-9889-b8f4b2944ba6")
 		(at 9.2 9.4 180)
 		(descr "Electronic101Lab channel logo, silkscreen only, 10 mm (made from marca/logo.png by logo_serigrafia.py)")
 		(property "Reference" "LOGO1"
 			(at 0 5.6 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "b56314e8-1b87-49bf-9f07-8ac84968cb6a")
+			(uuid "e4018658-94dd-441f-a42d-3960ca810dcf")
 			(effects
 				(font
 					(size 1 1)
@@ -5546,7 +5546,7 @@
 			(at 0 -5.6 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "04a30140-8030-4da8-8845-610ba37b67d0")
+			(uuid "4c199abc-a6f1-4b4d-aa2a-a871fcdaa91a")
 			(effects
 				(font
 					(size 1 1)
@@ -5559,7 +5559,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c5fa3e84-8b16-4d57-bcad-5ad71286da63")
+			(uuid "95688ff5-40c3-49c5-b4f8-a2a52a83a6a5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5571,7 +5571,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "6e0e90b4-a8f8-4c02-a9c5-e3a30fc9947d")
+			(uuid "d2c1c437-5860-438e-81ba-40d01eb270d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5592,7 +5592,7 @@
 			)
 			(fill yes)
 			(layer "B.SilkS")
-			(uuid "63ba4b9e-45ce-4cd0-afa8-ed768efef2bf")
+			(uuid "7d16217f-228f-40a7-83f6-0b6d58ee7f38")
 		)
 		(fp_poly
 			(pts
@@ -5606,7 +5606,7 @@
 			)
 			(fill yes)
 			(layer "B.SilkS")
-			(uuid "685373bb-e8fb-48cf-a59a-bd143fa8ca8d")
+			(uuid "4fb48845-d630-43b4-a258-bbe812778734")
 		)
 		(fp_poly
 			(pts
@@ -5626,7 +5626,7 @@
 			)
 			(fill yes)
 			(layer "B.SilkS")
-			(uuid "0cd8d12c-a4d9-472b-8206-bbed5dbc696d")
+			(uuid "071a51ac-f6fe-426d-926f-40c9b97743b0")
 		)
 		(fp_poly
 			(pts
@@ -5710,7 +5710,7 @@
 			)
 			(fill yes)
 			(layer "B.SilkS")
-			(uuid "b7d7efdc-432f-4f78-b24d-1daa3eac695f")
+			(uuid "86f1ff44-5153-4279-b7cd-cee5504d0c0b")
 		)
 		(embedded_fonts no)
 	)
@@ -5769,7 +5769,7 @@
 	(gr_text "2026-12-02"
 		(at 4.6 4.6 0)
 		(layer "F.SilkS")
-		(uuid "d09a0be5-4e3b-4d60-9f5b-0f355fcdc81b")
+		(uuid "f6185a39-4c26-4bc7-a488-d312c2302ae1")
 		(effects
 			(font
 				(size 1 0.9)
@@ -5841,7 +5841,7 @@
 	(gr_text "Electronic101Lab - Differential Pressure Sensors rev A"
 		(at 58 10.4 0)
 		(layer "B.SilkS")
-		(uuid "774255c4-2a79-45e9-9886-bdca49413db4")
+		(uuid "c1947a4b-3b1f-43d8-93b0-627a45769ebf")
 		(effects
 			(font
 				(size 1 0.8)
@@ -5853,7 +5853,7 @@
 	(gr_text "github.com/Electronic101Lab"
 		(at 58 12.2 0)
 		(layer "B.SilkS")
-		(uuid "46b2d6a8-7ba5-41f0-8dd5-1fa54c612822")
+		(uuid "8d649c06-1ce9-4050-8114-3ded2d3d9e5c")
 		(effects
 			(font
 				(size 1 0.8)
@@ -5865,7 +5865,7 @@
 	(gr_text "2026-12-02"
 		(at 58 14 0)
 		(layer "B.SilkS")
-		(uuid "71c8d85a-7eeb-4996-ae09-4266cf1f70b5")
+		(uuid "eb67958b-504d-40cf-b351-021989660068")
 		(effects
 			(font
 				(size 1 0.8)
