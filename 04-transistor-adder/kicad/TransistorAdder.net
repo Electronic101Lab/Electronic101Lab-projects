@@ -1,0 +1,4012 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\04_TransistorAdder\\07_KiCad\\TransistorAdder_AdderBoard_revA_KiCad\\TransistorAdder.kicad_sch")
+		(date "2026-12-01T22:09:33")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Transistor Adder - a half adder from 11 NPN transistors")
+				(company)
+				(rev "A")
+				(date "2026-11-26")
+				(source "TransistorAdder.kicad_sch")
+				(comment
+					(number "1")
+					(value "Electronic101Lab - from sand to chip")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "Yellow")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113YD")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1284-ND")
+				(field
+					(name "Nota") "Input A indicator, 5 mm yellow; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113YD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1284-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Input A indicator, 5 mm yellow; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3a930831-24b4-4945-b877-dd3dcf00dbbf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "Yellow")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113YD")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1284-ND")
+				(field
+					(name "Nota") "Input B indicator, 5 mm yellow; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113YD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1284-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Input B indicator, 5 mm yellow; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fd697146-377a-482c-be7e-79eee8fd81dd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "Red")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "CARRY output (binary 2s digit), 5 mm red; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "CARRY output (binary 2s digit), 5 mm red; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "621a8b4b-4a06-4be6-987f-205916042ff6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "Green")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113GD")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1263-ND")
+				(field
+					(name "Nota") "SUM output (binary 1s digit), 5 mm green; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113GD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1263-ND")
+			)
+			(property
+				(name "Nota")
+				(value "SUM output (binary 1s digit), 5 mm green; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bc908774-1f49-4935-8f56-69482a7c2600")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "5V IN")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC002SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC002SAAN-RC-ND")
+				(field
+					(name "Nota") "1x2 2.54 mm header: pin 1 +5V, pin 2 GND (Arduino 5V pin or USB supply)")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC002SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC002SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "1x2 2.54 mm header: pin 1 +5V, pin 2 GND (Arduino 5V pin or USB supply)")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "66fa4ec2-ebd9-4d26-ba1e-60cf27ebebc1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G1, top transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G1, top transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "02c61bb1-a2f5-421b-9a2e-ab55fc73e5e4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G1, bottom transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G1, bottom transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0332e79c-8b9f-4ee9-b141-17d61c5df949")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G5 inverter: CARRY = NOT N1 = A AND B")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G5 inverter: CARRY = NOT N1 = A AND B")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ca3baca1-1ba5-410c-bb1e-08280e9df6fa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G2, top transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G2, top transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2eca670e-b621-4aa1-a132-160ca3335b9a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q5")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G2, bottom transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G2, bottom transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "895e5471-fa70-4780-bc7a-f1f57a79417e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q6")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G3, top transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G3, top transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c97cd455-6a1a-4e04-9225-be7a2d25833a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q7")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G3, bottom transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G3, bottom transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8519ce4c-b620-4493-9d42-308f6a5c7fc7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q8")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G4, top transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G4, top transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "42f5ad9c-2131-4ab3-9fc8-dbe667d9c6dc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q9")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "G4, bottom transistor of the series pair")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G4, bottom transistor of the series pair")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a1c2320c-5acb-44a1-8d0b-f5f15d9fdc20")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q10")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "LED driver for CARRY, 2s digit")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "LED driver for CARRY, 2s digit")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a8b7d85e-2584-4deb-a582-b31405701ff8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q11")
+			(value "2N3904")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline_Wide")
+			(fields
+				(field
+					(name "MPN") "2N3904BU")
+				(field
+					(name "Fabricante") "onsemi")
+				(field
+					(name "DigiKey") "2N3904FS-ND")
+				(field
+					(name "Nota") "LED driver for SUM, 1s digit")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline_Wide")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_EBC")
+				(description "NPN transistor, emitter/base/collector")
+			)
+			(property
+				(name "MPN")
+				(value "2N3904BU")
+			)
+			(property
+				(name "Fabricante")
+				(value "onsemi")
+			)
+			(property
+				(name "DigiKey")
+				(value "2N3904FS-ND")
+			)
+			(property
+				(name "Nota")
+				(value "LED driver for SUM, 1s digit")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3642beea-e4cd-4d7a-9165-9d111504b0f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "input A pull-down: released = 0")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "input A pull-down: released = 0")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a43135c1-e364-4c09-a315-ae2f05acb022")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "470")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-470R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "470QBK-ND")
+				(field
+					(name "Nota") "input A LED current, about 6 mA")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-470R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "470QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "input A LED current, about 6 mA")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "036856ae-aceb-4702-a4df-dc052c767dc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "input B pull-down: released = 0")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "input B pull-down: released = 0")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ff20685a-e050-4c6f-8124-087c4195590a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "470")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-470R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "470QBK-ND")
+				(field
+					(name "Nota") "input B LED current, about 6 mA")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-470R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "470QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "input B LED current, about 6 mA")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1c8643b3-0dd9-446d-bf27-b80f152ec74d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-1K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "1.0KQBK-ND")
+				(field
+					(name "Nota") "G1 pull-up (output HIGH unless both transistors conduct)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-1K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "1.0KQBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G1 pull-up (output HIGH unless both transistors conduct)")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "42e1ccfe-be51-4a46-93f5-9332e7461318")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G1")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G1")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1ab8d45f-18a9-4a93-946a-b31ef30b5ca0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G1")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G1")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "86a9858f-f199-4363-8410-2b5dc6a8df75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-1K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "1.0KQBK-ND")
+				(field
+					(name "Nota") "G5 pull-up (CARRY)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-1K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "1.0KQBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G5 pull-up (CARRY)")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ee28dc0f-5712-4949-ba1c-ddfce58ad5c7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G5")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G5")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "80df9287-9b47-43dc-ae4d-dcb549f13c68")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-1K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "1.0KQBK-ND")
+				(field
+					(name "Nota") "G2 pull-up (output HIGH unless both transistors conduct)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-1K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "1.0KQBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G2 pull-up (output HIGH unless both transistors conduct)")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ce705106-78f5-453e-98ad-2bddd0d384b9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G2")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G2")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "67c81590-3ced-41eb-8ce9-ecb80ca956f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G2")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G2")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "621f0c17-d8d4-4360-bc92-0488c03d1965")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-1K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "1.0KQBK-ND")
+				(field
+					(name "Nota") "G3 pull-up (output HIGH unless both transistors conduct)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-1K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "1.0KQBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G3 pull-up (output HIGH unless both transistors conduct)")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c33ceb6-abd6-4f55-b11e-851758650573")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G3")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G3")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "95f3ae86-1058-4231-adbc-6b916729f983")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G3")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G3")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3f4c8288-cab3-4389-8206-9713fc0876b4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-1K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "1.0KQBK-ND")
+				(field
+					(name "Nota") "G4 pull-up (output HIGH unless both transistors conduct)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-1K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "1.0KQBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "G4 pull-up (output HIGH unless both transistors conduct)")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4c109630-a9fe-48b1-ae8d-b5a992eeddca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G4")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G4")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9d4f4c49-f71e-478b-bf4d-a6b4b854cc7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, G4")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, G4")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32e6d723-4d1d-4179-96d5-4f7e7e7c25ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "470")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-470R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "470QBK-ND")
+				(field
+					(name "Nota") "CARRY, 2s digit LED current, about 6 mA")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-470R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "470QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "CARRY, 2s digit LED current, about 6 mA")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "37bc1c0a-8053-4671-a623-a7e50f308542")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, CARRY, 2s digit driver")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, CARRY, 2s digit driver")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a1df6bbd-74f0-4a68-b4be-23778b2ed07b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "470")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-470R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "470QBK-ND")
+				(field
+					(name "Nota") "SUM, 1s digit LED current, about 6 mA")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-470R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "470QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "SUM, 1s digit LED current, about 6 mA")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b99be092-220d-41d1-89f0-457faf4eca16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "base resistor, SUM, 1s digit driver")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "base resistor, SUM, 1s digit driver")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "01a03f86-0d4e-4a45-b7b8-8fcc5ce32a4f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "A")
+			(footprint "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x")
+			(fields
+				(field
+					(name "MPN") "B3F-1000")
+				(field
+					(name "Fabricante") "Omron (Aratas)")
+				(field
+					(name "DigiKey") "SW400-ND")
+				(field
+					(name "Nota") "Input A: pressed = 1 (+5V); 6x6 mm THT tactile, pads 1-1 and 2-2 joined internally")
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "B3F-1000")
+			)
+			(property
+				(name "Fabricante")
+				(value "Omron (Aratas)")
+			)
+			(property
+				(name "DigiKey")
+				(value "SW400-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Input A: pressed = 1 (+5V); 6x6 mm THT tactile, pads 1-1 and 2-2 joined internally")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6fc4c5fb-111a-4e86-a887-141c36b772a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "B")
+			(footprint "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x")
+			(fields
+				(field
+					(name "MPN") "B3F-1000")
+				(field
+					(name "Fabricante") "Omron (Aratas)")
+				(field
+					(name "DigiKey") "SW400-ND")
+				(field
+					(name "Nota") "Input B: pressed = 1 (+5V); 6x6 mm THT tactile, pads 1-1 and 2-2 joined internally")
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "B3F-1000")
+			)
+			(property
+				(name "Fabricante")
+				(value "Omron (Aratas)")
+			)
+			(property
+				(name "DigiKey")
+				(value "SW400-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Input B: pressed = 1 (+5V); 6x6 mm THT tactile, pads 1-1 and 2-2 joined internally")
+			)
+			(property
+				(name "Sheetname")
+				(value "TransistorAdder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TransistorAdder.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f82b7b13-957d-401b-b6f3-727e1dacaa9b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_BJT")
+			(part "Q_NPN_EBC")
+			(description "NPN transistor, emitter/base/collector")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "Q_NPN_EBC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "NPN transistor, emitter/base/collector")
+				(field
+					(name "Sim.Device") "NPN")
+				(field
+					(name "Sim.Pins") "1=E 2=B 3=C")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+		(library
+			(logical "Transistor_BJT")
+			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "A")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "B")
+			(class "Default")
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "CARRY")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q10")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q11")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q7")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q9")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "N1")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(D3-K)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q10")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(D4-A)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(D4-K)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q11")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(Q1-B)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(Q1-E)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(Q2-B)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(Q3-B)")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(Q4-B)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(Q4-C)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(Q4-E)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(Q5-B)")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(Q6-B)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(Q6-C)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(Q6-E)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q7")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(Q7-B)")
+			(class "Default")
+			(node
+				(ref "Q7")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(Q8-B)")
+			(class "Default")
+			(node
+				(ref "Q8")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(Q8-E)")
+			(class "Default")
+			(node
+				(ref "Q8")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q9")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(Q9-B)")
+			(class "Default")
+			(node
+				(ref "Q9")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(Q10-B)")
+			(class "Default")
+			(node
+				(ref "Q10")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(Q11-B)")
+			(class "Default")
+			(node
+				(ref "Q11")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "SUM")
+			(class "Default")
+			(node
+				(ref "Q8")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+	)
+)
