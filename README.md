@@ -10,6 +10,7 @@ Click a folder, or use **Code → Download ZIP** to get everything at once.
 | 01 | [Breadboard Buddy](01-breadboard-buddy/) | 3 LEDs, 2 buttons and a trimmer that plug into a breadboard (Arduino / ESP32) | Rev. A, designed, not built yet |
 | 02 | [Hello World with Arduino Uno](02-hello-world-uno/) | Blink, chaser and fade on the Breadboard Buddy LEDs | Code compiled; board not built yet |
 | 03 | [Fuse Demo Board](03-fuse-demo-board/) | 12 V / 5 V supply with one fuse of each type (5×20 glass, SMD, TR5, PTC radial, PTC SMD) | Rev. A, designed, not built yet |
+| 04 | [Transistor Adder](04-transistor-adder/) | Half adder from 11 NPN transistors: press A and B, LEDs show 1 + 1 = 10 | Rev. A, designed and simulated, not built yet |
 
 **License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
 Build it, change it, even sell it — just credit Electronic101Lab.
