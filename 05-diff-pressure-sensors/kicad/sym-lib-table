@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "e101")(type "KiCad")(uri "${KIPRJMOD}/e101.kicad_sym")(options "")(descr "Electronic101Lab custom symbols"))
+)
