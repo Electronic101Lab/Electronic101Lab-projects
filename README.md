@@ -12,6 +12,7 @@ Click a folder, or use **Code → Download ZIP** to get everything at once.
 | 03 | [Fuse Demo Board](03-fuse-demo-board/) | 12 V / 5 V supply with one fuse of each type (5×20 glass, SMD, TR5, PTC radial, PTC SMD) | Rev. A, designed, not built yet |
 | 04 | [Transistor Adder](04-transistor-adder/) | Half adder from 11 NPN transistors: press A and B, LEDs show 1 + 1 = 10 | Rev. A, designed and simulated, not built yet |
 | 05 | [Differential Pressure Sensors](05-diff-pressure-sensors/) | ND130 (differential) + DLHR (gage) on a board that plugs into a Waveshare ESP32-S3 3.5" touch display | Rev. A, built and running in our lab |
+| 06 | [Servo with Arduino UNO](06-servo-arduino/) | 3 servo sketches (sweep, knob, the 50 Hz signal by hand) + a Servo Board that powers the servo on its own 5 V so the UNO stops resetting | Rev. A, designed and simulated, not built yet |
 
 **License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
 Build it, change it, even sell it — just credit Electronic101Lab.
