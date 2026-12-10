@@ -1,0 +1,3 @@
+Sketch uses 1068 bytes (3%) of program storage space. Maximum is 32256 bytes.
+Global variables use 17 bytes (0%) of dynamic memory, leaving 2031 bytes for local variables. Maximum is 2048 bytes.
+salida 0
