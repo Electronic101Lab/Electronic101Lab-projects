@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-09",
+ "partes_una_placa": 5.08,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en l\u00ednea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05, esta \u00faltima con m\u00e1scara negra); esta placa mide 50 x 34 mm. Sin env\u00edo."
+ },
+ "placa_mas_5_pcb": 9.08,
+ "servo": 6.96,
+ "uno": 27.6,
+ "con_servo": 16.04,
+ "todo": 43.64,
+ "nota": "USD sin env\u00edo ni impuestos; precios de DigiKey a cantidad 1."
+}
