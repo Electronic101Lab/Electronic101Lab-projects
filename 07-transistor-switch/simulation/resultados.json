@@ -1,0 +1,31 @@
+{
+ "rele_con_diodo": {
+  "ib_ma": 8.71,
+  "i_carga_ma": 77.6,
+  "vce_on_v": 0.11,
+  "vce_arranque_v": 0.036,
+  "pico_apagado_v": 5.52,
+  "ms_hasta_soltar_bobina": 2.72
+ },
+ "rele_sin_diodo": {
+  "ib_ma": 8.71,
+  "i_carga_ma": 77.6,
+  "vce_on_v": 0.11,
+  "vce_arranque_v": 0.036,
+  "pico_apagado_v": 3451.2
+ },
+ "motor_con_diodo": {
+  "ib_ma": 12.19,
+  "i_carga_ma": 378.5,
+  "vce_on_v": 0.458,
+  "vce_arranque_v": 0.457,
+  "pico_apagado_v": 5.58
+ },
+ "motor_sin_diodo": {
+  "ib_ma": 12.19,
+  "i_carga_ma": 378.5,
+  "vce_on_v": 0.458,
+  "vce_arranque_v": 0.457,
+  "pico_apagado_v": 1280.92
+ }
+}
