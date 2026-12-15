@@ -14,6 +14,7 @@ Click a folder, or use **Code → Download ZIP** to get everything at once.
 | 05 | [Differential Pressure Sensors](05-diff-pressure-sensors/) | ND130 (differential) + DLHR (gage) on a board that plugs into a Waveshare ESP32-S3 3.5" touch display | Rev. A, built and running in our lab |
 | 06 | [Servo with Arduino UNO](06-servo-arduino/) | 3 servo sketches (sweep, knob, the 50 Hz signal by hand) + a Servo Board that powers the servo on its own 5 V so the UNO stops resetting | Rev. A, designed and simulated, not built yet |
 | 07 | [Transistor Switch](07-transistor-switch/) | One Arduino pin switches a DC motor and a relay through NPN transistors: base resistors calculated, flyback diodes, 3 sketches | Rev. A, designed and simulated, not built yet |
+| 08 | [555 Timer Blinker](08-timer-555-blinker/) | An NE555 in astable mode blinks two LEDs with no microcontroller; the blink formula checked by simulation, plus 2 optional UNO sketches that measure it | Rev. A, designed and simulated, not built yet |
 
 **License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
 Build it, change it, even sell it — just credit Electronic101Lab.
