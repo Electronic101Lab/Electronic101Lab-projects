@@ -1,0 +1,60 @@
+{
+ "formula": {
+  "th_s": 0.4782,
+  "tl_s": 0.4712,
+  "periodo_s": 0.9494,
+  "f_hz": 1.0511,
+  "duty_alto_pct": 50.4,
+  "primer_alto_s": 0.758
+ },
+ "simulacion": {
+  "primer_alto_s": 0.759,
+  "th_s": 0.478,
+  "tl_s": 0.491,
+  "periodo_s": 0.969,
+  "f_hz": 1.032,
+  "duty_alto_pct": 49.3,
+  "ciclos": 4,
+  "thr_max_v": 3.332,
+  "thr_min_v": 1.668,
+  "i_d1_ma": 3.84,
+  "i_d2_ma": 8.53
+ },
+ "error_formula_vs_sim_pct": -1.82,
+ "rango_tolerancias": {
+  "f_min_hz": 0.8342,
+  "f_max_hz": 1.383,
+  "nota": "C1 +20 % y R +5 % (lento) / C1 -20 % y R -5 % (r\u00e1pido)"
+ },
+ "sim_c1_mas20": {
+  "primer_alto_s": 0.91,
+  "th_s": 0.574,
+  "tl_s": 0.59,
+  "periodo_s": 1.164,
+  "f_hz": 0.859,
+  "duty_alto_pct": 49.3,
+  "ciclos": 3,
+  "thr_max_v": 3.333,
+  "thr_min_v": 1.667,
+  "i_d1_ma": 3.84,
+  "i_d2_ma": 8.53
+ },
+ "sim_c1_menos20": {
+  "primer_alto_s": 0.607,
+  "th_s": 0.383,
+  "tl_s": 0.393,
+  "periodo_s": 0.776,
+  "f_hz": 1.289,
+  "duty_alto_pct": 49.3,
+  "ciclos": 6,
+  "thr_max_v": 3.333,
+  "thr_min_v": 1.668,
+  "i_d1_ma": 3.84,
+  "i_d2_ma": 8.53
+ },
+ "sim_vcc_9v": {
+  "th_s": 0.478,
+  "tl_s": 0.491,
+  "f_hz": 1.032
+ }
+}
