@@ -1,0 +1,39 @@
+{
+ "fecha": "2026-12-15",
+ "partes_una_placa": 4.68,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 58 x 36 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 8.68,
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09",
+ "con_uno": 36.28,
+ "mas_caro": {
+  "ref": "C2/C3",
+  "mpn": "C320C104K5R5TA",
+  "usd": 1.49
+ },
+ "fechas_precios": {
+  "2026-12-15": [
+   "U1",
+   "R2",
+   "C1"
+  ],
+  "2026-12-11": [
+   "J1",
+   "R1",
+   "C2",
+   "C3",
+   "R3",
+   "R4",
+   "D2"
+  ],
+  "2026-12-01": [
+   "D1"
+  ]
+ },
+ "nota": "USD sin envío ni impuestos; precios de DigiKey a cantidad 1. C1 (ECA-1HM100) sin stock el 15-dic."
+}

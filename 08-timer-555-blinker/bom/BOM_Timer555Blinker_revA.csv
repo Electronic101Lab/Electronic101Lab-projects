@@ -1,0 +1,14 @@
+﻿Cantidad,Referencias,Descripcion,Valor,Fabricante,MPN,Proveedor,PN proveedor,Estado,LCSC,Huella KiCad,Nota,Precio unitario USD,Subtotal USD
+1,J1,"1x3 pin header 2.54 mm, to the UNO (5V, GND, OUT)",UNO,Sullins Connector Solutions,PRPC003SAAN-RC,DigiKey,35-PRPC003SAAN-RC-ND,VERIFICADO 2026-12-11,,PinHeader_1x03_P2.54mm_Vertical,"1 +5V, 2 GND, 3 OUT (to UNO D2 to measure); jumper wires",0.10,0.10
+1,U1,"NE555P timer, 8-PDIP",NE555P,Texas Instruments,NE555P,DigiKey,296-NE555P-ND,VERIFICADO 2026-12-15,,DIP-8_W7.62mm,"555 timer, 8-PDIP; 1 GND, 2 TRIG, 3 OUT, 4 RESET, 5 CONT, 6 THRES, 7 DISCH, 8 VCC; VCC 4.5-16 V",0.51,0.51
+1,R1,"1 k 1/4 W, RA",1k,YAGEO,CFR-25JB-52-1K,DigiKey,1.0KQBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,RA: VCC to DISCH,0.10,0.10
+1,R2,"68 k 1/4 W, RB",68k,YAGEO,CFR-25JB-52-68K,DigiKey,68KQBK-ND,VERIFICADO 2026-12-15,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,RB: DISCH to THRES/TRIG,0.10,0.10
+1,C1,"10 uF 50 V electrolytic D5 P2.0, timing C",10uF 50V,Panasonic,ECA-1HM100,DigiKey,P5178-ND,VERIFICADO 2026-12-15,,CP_Radial_D5.0mm_P2.00mm,"Timing capacitor C, electrolytic +-20 %; + to THRES/TRIG",0.23,0.23
+1,C2,"100 nF 50 V X7R ceramic, CONT bypass",100nF,KEMET,C320C104K5R5TA,DigiKey,399-4264-ND,VERIFICADO 2026-12-11,,C_Disc_D5.0mm_W2.5mm_P2.50mm,CONT to GND: keeps the 2/3 VCC threshold quiet,1.49,1.49
+1,C3,"100 nF 50 V X7R ceramic, VCC decoupling",100nF,KEMET,C320C104K5R5TA,DigiKey,399-4264-ND,VERIFICADO 2026-12-11,,C_Disc_D5.0mm_W2.5mm_P2.50mm,"VCC decoupling, next to U1 pin 8",1.49,1.49
+1,R3,"330 ohm 1/4 W, D1 current",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D1 current (output HIGH),0.11,0.11
+1,R4,"330 ohm 1/4 W, D2 current",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D2 current (output LOW),0.11,0.11
+1,D1,"5 mm red LED, ON when OUT is HIGH",Red,Kingbright,WP7113ID,DigiKey,754-1264-ND,VERIFICADO 2026-12-01,,LED_D5.0mm,"5 mm red, ON when OUT is HIGH; pin 1 = K",0.21,0.21
+1,D2,"5 mm green LED, ON when OUT is LOW",Green,Kingbright,WP7113GD,DigiKey,754-1263-ND,VERIFICADO 2026-12-11,,LED_D5.0mm,"5 mm green, ON when OUT is LOW; pin 1 = K",0.23,0.23
+1,PCB,"PCB 58 x 36 mm, 2 layers FR-4 1.6 mm, black mask (5 per order)",Rev A,JLCPCB,-,JLCPCB,-,COTIZADO 2026-12-02,,-,precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 58 x 36 mm. Sin envío. No se pidió nada.,0.80,4.00 (5 boards)
+1,UNO,Arduino UNO R3 (optional: only to power and measure) (off-board),,Arduino,A000066,DigiKey,1050-1024-ND,VERIFICADO 2026-12-09,,-,not on the PCB,27.60,27.60
