@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-18",
+ "partes_una_placa": 6.09,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 60 x 34 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 10.09,
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09",
+ "con_uno": 37.69,
+ "mas_caro": {
+  "ref": "LDR1",
+  "mpn": "PDV-P8001",
+  "usd": 1.6
+ },
+ "fechas_precios": {
+  "2026-12-18": [
+   "LDR1"
+  ],
+  "2026-12-11": [
+   "C1",
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "D1",
+   "D2",
+   "D3"
+  ],
+  "2026-12-09": [
+   "J1",
+   "J2",
+   "RV1"
+  ],
+  "2026-12-01": [
+   "D4"
+  ]
+ },
+ "nota": "USD sin envío ni impuestos; precios de DigiKey a cantidad 1. LDR1 sin stock el 18-dic (precio leído vía buscador)."
+}

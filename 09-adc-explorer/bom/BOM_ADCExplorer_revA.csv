@@ -1,0 +1,17 @@
+﻿Cantidad,Referencias,Descripcion,Valor,Fabricante,MPN,Proveedor,PN proveedor,Estado,LCSC,Huella KiCad,Nota,Precio unitario USD,Subtotal USD
+1,J1,"1x4 pin header 2.54 mm, to the UNO (5V, GND, A0, A1)",UNO A,Sullins Connector Solutions,PRPC004SAAN-RC,DigiKey,35-PRPC004SAAN-RC-ND,VERIFICADO 2026-12-09,,PinHeader_1x04_P2.54mm_Vertical,"To the UNO: 1 +5V, 2 GND, 3 KNOB (A0), 4 LIGHT (A1); jumper wires",0.10,0.10
+1,J2,"1x4 pin header 2.54 mm, to the UNO (D3..D6)",UNO D,Sullins Connector Solutions,PRPC004SAAN-RC,DigiKey,35-PRPC004SAAN-RC-ND,VERIFICADO 2026-12-09,,PinHeader_1x04_P2.54mm_Vertical,"To the UNO: 1 BAR1 (D3), 2 BAR2 (D4), 3 BAR3 (D5), 4 BAR4 (D6); jumper wires",0.10,0.10
+1,C1,"100 nF 50 V X7R ceramic, +5V decoupling",100nF,KEMET,C320C104K5R5TA,DigiKey,399-4264-ND,VERIFICADO 2026-12-11,,C_Disc_D5.0mm_W2.5mm_P2.50mm,+5V decoupling on the board,1.49,1.49
+1,RV1,"10 k trimmer, 1 turn, side adjust (the knob)",10k,Bourns Inc.,3386W-1-103LF,DigiKey,3386W-103LF-ND,VERIFICADO 2026-12-09,,Potentiometer_Bourns_3386W_Horizontal,"The knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A0",1.36,1.36
+1,LDR1,"CdS photocell (LDR), 3-11 k at 10 lux",PDV-P8001,Advanced Photonix,PDV-P8001,DigiKey,PDV-P8001-ND,VERIFICADO 2026-12-18,,R_LDR_5.1x4.3mm_P3.4mm_Vertical,"CdS photocell: 3-11 k at 10 lux, >= 200 k dark (10 s after 10 lux); +5V to A1",1.60,1.60
+1,R1,"10 k 1/4 W, fixed half of the light divider",10k,YAGEO,CFR-25JB-52-10K,DigiKey,13-CFR-25JB-52-10K-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Fixed half of the light divider: A1 to GND,0.10,0.10
+1,R2,"330 ohm 1/4 W, D1 current",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D1 current,0.11,0.11
+1,R3,"330 ohm 1/4 W, D2 current",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D2 current,0.11,0.11
+1,R4,"330 ohm 1/4 W, D3 current",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D3 current,0.11,0.11
+1,R5,"330 ohm 1/4 W, D4 current",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D4 current,0.11,0.11
+1,D1,"5 mm green LED, bar 1",Green,Kingbright,WP7113GD,DigiKey,754-1263-ND,VERIFICADO 2026-12-11,,LED_D5.0mm,"Bar 1 (D3), 5 mm green; pin 1 = K",0.23,0.23
+1,D2,"5 mm green LED, bar 2",Green,Kingbright,WP7113GD,DigiKey,754-1263-ND,VERIFICADO 2026-12-11,,LED_D5.0mm,"Bar 2 (D4), 5 mm green; pin 1 = K",0.23,0.23
+1,D3,"5 mm yellow LED, bar 3",Yellow,Kingbright,WP7113YD,DigiKey,754-1284-ND,VERIFICADO 2026-12-11,,LED_D5.0mm,"Bar 3 (D5), 5 mm yellow; pin 1 = K",0.23,0.23
+1,D4,"5 mm red LED, bar 4",Red,Kingbright,WP7113ID,DigiKey,754-1264-ND,VERIFICADO 2026-12-01,,LED_D5.0mm,"Bar 4 (D6), 5 mm red; pin 1 = K",0.21,0.21
+1,PCB,"PCB 60 x 34 mm, 2 layers FR-4 1.6 mm, black mask (5 per order)",Rev A,JLCPCB,-,JLCPCB,-,COTIZADO 2026-12-02,,-,precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 60 x 34 mm. Sin envío. No se pidió nada.,0.80,4.00 (5 boards)
+1,UNO,Arduino UNO R3 (reads the board; jumper wires) (off-board),,Arduino,A000066,DigiKey,1050-1024-ND,VERIFICADO 2026-12-09,,-,not on the PCB,27.60,27.60
