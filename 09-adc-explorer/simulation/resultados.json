@@ -1,0 +1,98 @@
+{
+ "vcc": 5.0,
+ "fuente": "ngspice (KiCad 10), .op por punto",
+ "perilla": {
+  "mitad_v": 2.5,
+  "mitad_adc": 512,
+  "tope_adc": 1023,
+  "cero_adc": 0,
+  "thevenin_max_ohm": 2500.0
+ },
+ "luz": {
+  "r1_ohm": 10000.0,
+  "10lux_3k": {
+   "r_ldr": 3000.0,
+   "v": 3.8462,
+   "adc": 787,
+   "thevenin_ohm": 2308
+  },
+  "10lux_11k": {
+   "r_ldr": 11000.0,
+   "v": 2.381,
+   "adc": 487,
+   "thevenin_ohm": 5238
+  },
+  "igual_10k": {
+   "r_ldr": 10000.0,
+   "v": 2.5,
+   "adc": 512,
+   "thevenin_ohm": 5000
+  },
+  "oscuro_200k": {
+   "r_ldr": 200000.0,
+   "v": 0.2381,
+   "adc": 48,
+   "thevenin_ohm": 9524
+  },
+  "oscuro_1M": {
+   "r_ldr": 1000000.0,
+   "v": 0.0495,
+   "adc": 10,
+   "thevenin_ohm": 9901
+  },
+  "thevenin_max_ohm": 10000.0
+ },
+ "leds": {
+  "rojo": {
+   "vf_tipica": 1.9,
+   "a_mA": 10.0,
+   "v_led": 1.916,
+   "i_mA": 9.35
+  },
+  "verde": {
+   "vf_tipica": 2.2,
+   "a_mA": 20.0,
+   "v_led": 2.174,
+   "i_mA": 8.56
+  },
+  "amarillo": {
+   "vf_tipica": 2.1,
+   "a_mA": 20.0,
+   "v_led": 2.077,
+   "i_mA": 8.86
+  }
+ },
+ "leds_total_mA_4_encendidos": 35.3,
+ "bandas": [
+  {
+   "leds": 0,
+   "desde": 0,
+   "hasta": 204
+  },
+  {
+   "leds": 1,
+   "desde": 205,
+   "hasta": 409
+  },
+  {
+   "leds": 2,
+   "desde": 410,
+   "hasta": 614
+  },
+  {
+   "leds": 3,
+   "desde": 615,
+   "hasta": 819
+  },
+  {
+   "leds": 4,
+   "desde": 820,
+   "hasta": 1023
+  }
+ ],
+ "adc": {
+  "paso_mV": 4.883,
+  "conversion_us_uno": 104.0,
+  "nota": "16 MHz / 128 = 125 kHz (wiring.c del núcleo AVR 1.8.8); 13 ciclos por conversión (hoja 23.4)"
+ }
+}
