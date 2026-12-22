@@ -1,0 +1,1397 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\10_LEDBandgap\\07_KiCad\\LEDBandgap_LEDBoard_revA_KiCad\\LEDBoard.kicad_sch")
+		(date "2026-12-22T01:05:39")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "LED Bandgap Board - five colors, five forward voltages")
+				(company)
+				(rev "A")
+				(date "2026-12-22")
+				(source "LEDBoard.kicad_sch")
+				(comment
+					(number "1")
+					(value "Electronic101Lab - why a red LED drops 1.8 V and a blue one 3 V")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "Red")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "GaAsP/GaP high efficiency red, 627 nm peak, VF 1.9 V typ at 10 mA; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "GaAsP/GaP high efficiency red, 627 nm peak, VF 1.9 V typ at 10 mA; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "136fb146-20d5-4bb5-ac96-eccc95a2677d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "Yellow")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113YD")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1284-ND")
+				(field
+					(name "Nota") "GaAsP/GaP yellow, 590 nm peak, VF 1.95 V typ at 10 mA; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113YD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1284-ND")
+			)
+			(property
+				(name "Nota")
+				(value "GaAsP/GaP yellow, 590 nm peak, VF 1.95 V typ at 10 mA; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5db283a4-6b43-4505-b778-169f13fcd5a9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "Green GaP")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113GD")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1263-ND")
+				(field
+					(name "Nota") "GaP green, 565 nm peak, VF 2 V typ at 10 mA; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113GD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1263-ND")
+			)
+			(property
+				(name "Nota")
+				(value "GaP green, 565 nm peak, VF 2 V typ at 10 mA; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f60c7f3c-f9b3-49c9-9e2b-8861a7340b42")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "Green InGaN")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ZGC/G")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1487-ND")
+				(field
+					(name "Nota") "InGaN green, 520 nm peak, VF 3.2 V typ at 20 mA; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ZGC/G")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1487-ND")
+			)
+			(property
+				(name "Nota")
+				(value "InGaN green, 520 nm peak, VF 3.2 V typ at 20 mA; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "191fa020-3deb-471b-a1c3-2e8db2e3b34d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "Blue")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113QBC/D")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1489-ND")
+				(field
+					(name "Nota") "InGaN blue, 460 nm peak, VF 3.3 V typ at 20 mA; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113QBC/D")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1489-ND")
+			)
+			(property
+				(name "Nota")
+				(value "InGaN blue, 460 nm peak, VF 3.3 V typ at 20 mA; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "85e26e51-edf9-42e3-b80e-00bdad099ba4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "UNO D")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC006SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC006SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1..5 DRIVE1..DRIVE5 (D3..D7), 6 GND; jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC006SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC006SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1..5 DRIVE1..DRIVE5 (D3..D7), 6 GND; jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0eaf9802-97ab-4b96-8f7c-4a0fd2cc72fd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "UNO A")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC006SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC006SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1..5 SENSE1..SENSE5 (A0..A4), 6 GND; jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC006SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC006SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1..5 SENSE1..SENSE5 (A0..A4), 6 GND; jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "376bbefe-3430-4243-b766-88be44f169d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "D1 current: DRIVE1 to SENSE1")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "D1 current: DRIVE1 to SENSE1")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4d6262df-9b1b-4038-a851-c6e190dd42ae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "D2 current: DRIVE2 to SENSE2")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "D2 current: DRIVE2 to SENSE2")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0248a3d4-07d3-4263-812e-33eb778f84be")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "D3 current: DRIVE3 to SENSE3")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "D3 current: DRIVE3 to SENSE3")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b5bfaec6-7b6d-41f1-86e4-004d22f360f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "D4 current: DRIVE4 to SENSE4")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "D4 current: DRIVE4 to SENSE4")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "57b4eb66-8ec1-4af8-b3b9-916006e3271f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "D5 current: DRIVE5 to SENSE5")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "D5 current: DRIVE5 to SENSE5")
+			)
+			(property
+				(name "Sheetname")
+				(value "LEDBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LEDBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7ca8d7d8-6fa9-48b7-a6d9-ee722812e9ac")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x06")
+			(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x06")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "DRIVE1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "DRIVE2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "DRIVE3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "DRIVE4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "DRIVE5")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "SENSE1")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "SENSE2")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "SENSE3")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "SENSE4")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "SENSE5")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+	)
+)

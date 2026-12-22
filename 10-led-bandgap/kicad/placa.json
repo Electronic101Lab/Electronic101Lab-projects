@@ -1,0 +1,27 @@
+{
+ "tamano": [60, 36],
+ "capas": 2,
+ "fabricante": {"nombre": "JLCPCB", "capas": 2, "espesor_mm": 1.6, "cobre_oz": 1, "mascara": "negra", "acabado": "HASL sin plomo"},
+ "clases_red": {
+  "Default": {"ancho": 0.3, "separacion": 0.2, "via": [0.6, 0.3]},
+  "ALIM": {"ancho": 0.6, "separacion": 0.25, "via": [0.8, 0.4], "redes": ["GND"]}
+ },
+ "reglas": {"separacion_min": 0.2, "pista_min": 0.2, "via_min": 0.6, "taladro_min": 0.3, "anillo_min": 0.13, "borde_cobre": 0.5},
+ "margen_colocacion": 1.2,
+ "fijos": {
+  "J1": [4.0, 4.5, 0],
+  "J2": [4.0, 21.0, 0],
+  "R1": [32.0, 5.0, 0], "R2": [32.0, 11.5, 0], "R3": [32.0, 18.0, 0], "R4": [32.0, 24.5, 0], "R5": [32.0, 31.0, 0],
+  "D1": [54.5, 5.0, 180], "D2": [54.5, 11.5, 180], "D3": [54.5, 18.0, 180], "D4": [54.5, 24.5, 180], "D5": [54.5, 31.0, 180]
+ },
+ "capas_plano": [],
+ "capas_relleno": ["F.Cu", "B.Cu"],
+ "dominios": [{"nombre": "placa", "plano": "GND", "region": [1.0, 1.0, 59.0, 35.0], "por_defecto": true,
+   "poligono_plano": [[0.3, 0.3], [59.7, 0.3], [59.7, 35.7], [0.3, 35.7]]}],
+ "modelos_3d": {
+  "D2": {"archivo": "${KIPRJMOD}/LEDBoard.3dshapes/LED_D5.0mm_Amarillo.step", "fuente": "copia del oficial LED_D5.0mm.step con color amarillo (proyecto 07)"},
+  "D3": {"archivo": "${KIPRJMOD}/LEDBoard.3dshapes/LED_D5.0mm_Verde.step", "fuente": "copia del oficial LED_D5.0mm.step con color verde (proyecto 07)"},
+  "D4": {"archivo": "${KIPRJMOD}/LEDBoard.3dshapes/LED_D5.0mm_VerdeInGaN.step", "fuente": "copia del oficial LED_D5.0mm.step con color verde claro (22-dic)"},
+  "D5": {"archivo": "${KIPRJMOD}/LEDBoard.3dshapes/LED_D5.0mm_Azul.step", "fuente": "copia del oficial LED_D5.0mm.step con color azul (22-dic)"}
+ }
+}
