@@ -19,3 +19,5 @@ Qty,References,Value,Manufacturer,MPN,DigiKey PN,KiCad footprint,Note
 1,RF1,0.5A PTC,Bourns,MF-RHT050-0,MF-RHT050-0-ND,Fuse_Bourns_MF-RHT050,"radial resettable PTC, 0.5 A hold, protects the 12 V output"
 1,RF2,0.2A PTC,Littelfuse,1210L020WR,F3350CT-ND,Fuse_1210_3225Metric,"SMD 1210 resettable PTC, 0.2 A hold, protects the 5 V output"
 1,U1,L7805,STMicroelectronics,L7805CV,497-1443-5-ND,TO-220-3_Vertical,"5 V linear regulator, TO-220 (no heatsink: keep the 5 V load under ~120 mA)"
+1,F1 fuse,1A T 250V,Littelfuse,0218001.MXP,F1745-ND,(goes in F1 holder),"5x20 mm glass time-lag (slow-blow) fuse 1 A 250 V, 218 series"
+1,F3 fuse,0.5A T TR5,Littelfuse,37205000411,WK4241BK-ND,(goes in F3 socket),"TR5 time-lag fuse 500 mA 250 V, 372 series"

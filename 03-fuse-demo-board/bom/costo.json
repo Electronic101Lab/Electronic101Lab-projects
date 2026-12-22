@@ -1,0 +1,39 @@
+{
+ "fecha": "2026-12-22",
+ "moneda": "USD, DigiKey, cantidad 1, sin envío ni impuestos",
+ "fuente": "fichas y resultados de digikey.com.mx/en (precios en USD; la ficha de digikey.com US devolvió 403) leídos el 22-dic-2026; J5 del BOM del 01-dic-2026",
+ "piezas": [
+  {"ref": "BR1", "mpn": "ABS2", "dk": "4878-ABS2CT-ND", "cant": 1, "usd": 0.25},
+  {"ref": "C1", "mpn": "EEU-FR1V471", "dk": "P14441-ND", "cant": 1, "usd": 1.15},
+  {"ref": "C2 C4", "mpn": "CL31B104KBCNNNC", "dk": "1276-1017-1-ND", "cant": 2, "usd": 0.14},
+  {"ref": "C3", "mpn": "CL31A106KBHNNNE", "dk": "1276-2876-1-ND", "cant": 1, "usd": 0.43, "nota": "sin stock el 22-dic (llegan 24-may-2027): buscar reemplazo 10 uF 50 V 1206 antes de pedir"},
+  {"ref": "D1", "mpn": "APTR3216SURCK", "dk": "754-1173-1-ND", "cant": 1, "usd": 0.21},
+  {"ref": "F1", "mpn": "0031.8201", "dk": "486-1258-ND", "cant": 1, "usd": 1.36, "nota": "portafusible 5x20"},
+  {"ref": "F1 fusible", "mpn": "0218001.MXP", "dk": "F1745-ND", "cant": 1, "usd": 1.56, "nota": "5x20 vidrio, time-lag 1 A 250 V"},
+  {"ref": "F2", "mpn": "0466.500NR", "dk": "F1454CT-ND", "cant": 1, "usd": 1.25},
+  {"ref": "F3", "mpn": "56000001009", "dk": "WK6235-ND", "cant": 1, "usd": 1.08, "nota": "zócalo TR5"},
+  {"ref": "F3 fusible", "mpn": "37205000411", "dk": "WK4241BK-ND", "cant": 1, "usd": 1.45, "nota": "TR5 serie 372, time-lag 0.5 A 250 V"},
+  {"ref": "J1 J2 J3 J4", "mpn": "1715721", "dk": "277-1263-ND", "cant": 4, "usd": 1.16},
+  {"ref": "J5", "mpn": "PRPC002SAAN-RC", "dk": "35-PRPC002SAAN-RC-ND", "cant": 1, "usd": 0.10, "fecha": "2026-12-01"},
+  {"ref": "Q1", "mpn": "IRLZ44NPBF", "dk": "IRLZ44NPBF-ND", "cant": 1, "usd": 1.80},
+  {"ref": "R1", "mpn": "RC1206FR-071KL", "dk": "311-1.00KFRCT-ND", "cant": 1, "usd": 0.11},
+  {"ref": "R2", "mpn": "RC1206FR-07100RL", "dk": "311-100FRCT-ND", "cant": 1, "usd": 0.11},
+  {"ref": "R3", "mpn": "RC1206FR-0710KL", "dk": "311-10.0KFRCT-ND", "cant": 1, "usd": 0.11},
+  {"ref": "RF1", "mpn": "MF-RHT050-0", "dk": "MF-RHT050-0-ND", "cant": 1, "usd": 0.89},
+  {"ref": "RF2", "mpn": "1210L020WR", "dk": "F3350CT-ND", "cant": 1, "usd": 0.50},
+  {"ref": "U1", "mpn": "L7805CV", "dk": "497-1443-5-ND", "cant": 1, "usd": 1.28}
+ ],
+ "partes_una_placa": 18.56,
+ "proteccion": {"usd": 8.34, "incluye": "F1 portafusible + fusible, F2, F3 zócalo + fusible, RF1, RF2, BR1"},
+ "mas_caro": {"ref": "Q1", "mpn": "IRLZ44NPBF", "usd": 1.80},
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 90 x 60 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 22.56,
+ "no_incluye": "las 5 resistencias de la protoboard para 02_RailWatch/03_SafeLoad (2 x 27k, 3 x 10k), el Arduino UNO y la fuente de 12 V",
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09"
+}
