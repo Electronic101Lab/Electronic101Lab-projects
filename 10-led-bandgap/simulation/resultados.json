@@ -1,0 +1,233 @@
+{
+ "fuente": "ngspice (KiCad 10), .op por punto",
+ "vcc": 5.0,
+ "r_led": 330.0,
+ "modelo": {
+  "N_GaAsP_GaP": 2.0,
+  "N_InGaN": 4.0,
+  "RS": 2.0
+ },
+ "paso_adc_mV": 4.883,
+ "leds": {
+  "rojo": {
+   "nombre": "Red",
+   "mpn": "WP7113ID",
+   "material": "GaAsP/GaP",
+   "lambda_nm": 627,
+   "vf_tip": 1.9,
+   "vf_max": 2.3,
+   "i_prueba_mA": 10.0,
+   "foton_eV": 1.977,
+   "fuerte": {
+    "v_anodo": 1.8966,
+    "i_mA": 9.404,
+    "adc": 388,
+    "vf_firmware": 1.895
+   },
+   "debil": {
+    "20k": {
+     "v_anodo": 1.6686,
+     "i_mA": 0.164,
+     "adc": 341,
+     "vf_firmware": 1.665
+    },
+    "35k": {
+     "v_anodo": 1.6403,
+     "i_mA": 0.095,
+     "adc": 335,
+     "vf_firmware": 1.636
+    },
+    "50k": {
+     "v_anodo": 1.6222,
+     "i_mA": 0.067,
+     "adc": 332,
+     "vf_firmware": 1.621
+    }
+   },
+   "pin_4v7": {
+    "v_anodo": 1.8897,
+    "i_mA": 8.516,
+    "adc": 387,
+    "vf_firmware": 1.89
+   },
+   "vf_menos_foton": -0.082,
+   "caida_debil_V": 0.256
+  },
+  "amarillo": {
+   "nombre": "Yellow",
+   "mpn": "WP7113YD",
+   "material": "GaAsP/GaP",
+   "lambda_nm": 590,
+   "vf_tip": 1.95,
+   "vf_max": 2.4,
+   "i_prueba_mA": 10.0,
+   "foton_eV": 2.101,
+   "fuerte": {
+    "v_anodo": 1.9455,
+    "i_mA": 9.256,
+    "adc": 398,
+    "vf_firmware": 1.943
+   },
+   "debil": {
+    "20k": {
+     "v_anodo": 1.7179,
+     "i_mA": 0.161,
+     "adc": 351,
+     "vf_firmware": 1.714
+    },
+    "35k": {
+     "v_anodo": 1.6896,
+     "i_mA": 0.094,
+     "adc": 346,
+     "vf_firmware": 1.689
+    },
+    "50k": {
+     "v_anodo": 1.6715,
+     "i_mA": 0.066,
+     "adc": 342,
+     "vf_firmware": 1.67
+    }
+   },
+   "pin_4v7": {
+    "v_anodo": 1.9385,
+    "i_mA": 8.368,
+    "adc": 397,
+    "vf_firmware": 1.938
+   },
+   "vf_menos_foton": -0.158,
+   "caida_debil_V": 0.256
+  },
+  "verde_gap": {
+   "nombre": "Green (GaP)",
+   "mpn": "WP7113GD",
+   "material": "GaP",
+   "lambda_nm": 565,
+   "vf_tip": 2.0,
+   "vf_max": 2.4,
+   "i_prueba_mA": 10.0,
+   "foton_eV": 2.194,
+   "fuerte": {
+    "v_anodo": 1.9944,
+    "i_mA": 9.108,
+    "adc": 408,
+    "vf_firmware": 1.992
+   },
+   "debil": {
+    "20k": {
+     "v_anodo": 1.7671,
+     "i_mA": 0.159,
+     "adc": 361,
+     "vf_firmware": 1.763
+    },
+    "35k": {
+     "v_anodo": 1.7388,
+     "i_mA": 0.092,
+     "adc": 356,
+     "vf_firmware": 1.738
+    },
+    "50k": {
+     "v_anodo": 1.7207,
+     "i_mA": 0.065,
+     "adc": 352,
+     "vf_firmware": 1.719
+    }
+   },
+   "pin_4v7": {
+    "v_anodo": 1.9873,
+    "i_mA": 8.22,
+    "adc": 406,
+    "vf_firmware": 1.982
+   },
+   "vf_menos_foton": -0.202,
+   "caida_debil_V": 0.256
+  },
+  "verde_ingan": {
+   "nombre": "Green (InGaN)",
+   "mpn": "WP7113ZGC/G",
+   "material": "InGaN",
+   "lambda_nm": 520,
+   "vf_tip": 3.2,
+   "vf_max": 4.0,
+   "i_prueba_mA": 20.0,
+   "foton_eV": 2.384,
+   "fuerte": {
+    "v_anodo": 3.0474,
+    "i_mA": 5.917,
+    "adc": 624,
+    "vf_firmware": 3.047
+   },
+   "debil": {
+    "20k": {
+     "v_anodo": 2.6296,
+     "i_mA": 0.117,
+     "adc": 538,
+     "vf_firmware": 2.627
+    },
+    "35k": {
+     "v_anodo": 2.5746,
+     "i_mA": 0.069,
+     "adc": 527,
+     "vf_firmware": 2.573
+    },
+    "50k": {
+     "v_anodo": 2.5395,
+     "i_mA": 0.049,
+     "adc": 520,
+     "vf_firmware": 2.539
+    }
+   },
+   "pin_4v7": {
+    "v_anodo": 3.0295,
+    "i_mA": 5.062,
+    "adc": 620,
+    "vf_firmware": 3.027
+   },
+   "vf_menos_foton": 0.663,
+   "caida_debil_V": 0.473
+  },
+  "azul": {
+   "nombre": "Blue",
+   "mpn": "WP7113QBC/D",
+   "material": "InGaN",
+   "lambda_nm": 460,
+   "vf_tip": 3.3,
+   "vf_max": 4.0,
+   "i_prueba_mA": 20.0,
+   "foton_eV": 2.695,
+   "fuerte": {
+    "v_anodo": 3.1418,
+    "i_mA": 5.631,
+    "adc": 643,
+    "vf_firmware": 3.14
+   },
+   "debil": {
+    "20k": {
+     "v_anodo": 2.7253,
+     "i_mA": 0.112,
+     "adc": 558,
+     "vf_firmware": 2.725
+    },
+    "35k": {
+     "v_anodo": 2.6705,
+     "i_mA": 0.066,
+     "adc": 546,
+     "vf_firmware": 2.666
+    },
+    "50k": {
+     "v_anodo": 2.6354,
+     "i_mA": 0.047,
+     "adc": 539,
+     "vf_firmware": 2.632
+    }
+   },
+   "pin_4v7": {
+    "v_anodo": 3.1231,
+    "i_mA": 4.779,
+    "adc": 639,
+    "vf_firmware": 3.12
+   },
+   "vf_menos_foton": 0.445,
+   "caida_debil_V": 0.471
+  }
+ }
+}
