@@ -1,0 +1,7 @@
+﻿arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:44Z
+ID                  Installed Latest Name
+arduino:avr         1.8.8     1.8.8  Arduino AVR Boards
+arduino:renesas_uno 1.6.0     1.6.0  Arduino UNO R4 Boards
+arduino:zephyr      1.1.0     1.1.0  Arduino Q Boards
+esp32:esp32         4.0.0     4.0.0  esp32
+
