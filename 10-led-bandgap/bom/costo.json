@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-22",
+ "partes_una_placa": 3.56,
+ "leds": 2.17,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 60 x 36 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 7.56,
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09",
+ "con_uno": 35.16,
+ "mas_caro": {
+  "ref": "D4",
+  "mpn": "WP7113ZGC/G",
+  "usd": 1.06
+ },
+ "fechas_precios": {
+  "2026-12-22": [
+   "J1",
+   "J2",
+   "D4",
+   "D5"
+  ],
+  "2026-12-11": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "D2",
+   "D3"
+  ],
+  "2026-12-01": [
+   "D1"
+  ]
+ },
+ "nota": "USD sin envío ni impuestos; precios de DigiKey a cantidad 1. Los del 22-dic se leyeron en la ficha de DigiKey US a través del buscador."
+}

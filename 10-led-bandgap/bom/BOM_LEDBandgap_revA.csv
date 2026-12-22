@@ -1,0 +1,15 @@
+﻿Cantidad,Referencias,Descripcion,Valor,Fabricante,MPN,Proveedor,PN proveedor,Estado,LCSC,Huella KiCad,Nota,Precio unitario USD,Subtotal USD
+1,J1,"1x6 pin header 2.54 mm, to the UNO (D3..D7, GND)",UNO D,Sullins Connector Solutions,PRPC006SAAN-RC,DigiKey,35-PRPC006SAAN-RC-ND,VERIFICADO 2026-12-22,,PinHeader_1x06_P2.54mm_Vertical,"To the UNO: 1..5 DRIVE1..DRIVE5 (D3..D7), 6 GND; jumper wires",0.42,0.42
+1,J2,"1x6 pin header 2.54 mm, to the UNO (A0..A4, GND)",UNO A,Sullins Connector Solutions,PRPC006SAAN-RC,DigiKey,35-PRPC006SAAN-RC-ND,VERIFICADO 2026-12-22,,PinHeader_1x06_P2.54mm_Vertical,"To the UNO: 1..5 SENSE1..SENSE5 (A0..A4), 6 GND; jumper wires",0.42,0.42
+1,R1,"330 ohm 1/4 W, red lane",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D1 current: DRIVE1 to SENSE1,0.11,0.11
+1,R2,"330 ohm 1/4 W, yellow lane",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D2 current: DRIVE2 to SENSE2,0.11,0.11
+1,R3,"330 ohm 1/4 W, green GaP lane",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D3 current: DRIVE3 to SENSE3,0.11,0.11
+1,R4,"330 ohm 1/4 W, green InGaN lane",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D4 current: DRIVE4 to SENSE4,0.11,0.11
+1,R5,"330 ohm 1/4 W, blue lane",330,YAGEO,CFR-25JB-52-330R,DigiKey,330QBK-ND,VERIFICADO 2026-12-11,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,D5 current: DRIVE5 to SENSE5,0.11,0.11
+1,D1,"5 mm red LED, GaAsP/GaP, 627 nm",Red,Kingbright,WP7113ID,DigiKey,754-1264-ND,VERIFICADO 2026-12-01,,LED_D5.0mm,"GaAsP/GaP high efficiency red, 627 nm peak, VF 1.9 V typ at 10 mA; pin 1 = K",0.21,0.21
+1,D2,"5 mm yellow LED, GaAsP/GaP, 590 nm",Yellow,Kingbright,WP7113YD,DigiKey,754-1284-ND,VERIFICADO 2026-12-11,,LED_D5.0mm,"GaAsP/GaP yellow, 590 nm peak, VF 1.95 V typ at 10 mA; pin 1 = K",0.23,0.23
+1,D3,"5 mm green LED, GaP, 565 nm",Green GaP,Kingbright,WP7113GD,DigiKey,754-1263-ND,VERIFICADO 2026-12-11,,LED_D5.0mm,"GaP green, 565 nm peak, VF 2 V typ at 10 mA; pin 1 = K",0.23,0.23
+1,D4,"5 mm green LED, InGaN, 520 nm",Green InGaN,Kingbright,WP7113ZGC/G,DigiKey,754-1487-ND,VERIFICADO 2026-12-22,,LED_D5.0mm,"InGaN green, 520 nm peak, VF 3.2 V typ at 20 mA; pin 1 = K",1.06,1.06
+1,D5,"5 mm blue LED, InGaN, 460 nm",Blue,Kingbright,WP7113QBC/D,DigiKey,754-1489-ND,VERIFICADO 2026-12-22,,LED_D5.0mm,"InGaN blue, 460 nm peak, VF 3.3 V typ at 20 mA; pin 1 = K",0.44,0.44
+1,PCB,"PCB 60 x 36 mm, 2 layers FR-4 1.6 mm, black mask (5 per order)",Rev A,JLCPCB,-,JLCPCB,-,COTIZADO 2026-12-02,,-,precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 60 x 36 mm. Sin envío. No se pidió nada.,0.80,4.00 (5 boards)
+1,UNO,Arduino UNO R3 (drives and reads the board; jumper wires) (off-board),,Arduino,A000066,DigiKey,1050-1024-ND,VERIFICADO 2026-12-09,,-,not on the PCB,27.60,27.60
