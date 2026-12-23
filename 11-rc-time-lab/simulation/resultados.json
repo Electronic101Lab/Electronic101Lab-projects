@@ -1,0 +1,184 @@
+{
+ "lento": {
+  "nombre": "lento",
+  "r_ohm": 10000.0,
+  "c_uf": 470.0,
+  "tau_teorico_s": 4.7,
+  "t_63_s": 4.6996,
+  "t_37_s": 4.6891,
+  "t_647_cuentas_s": 4.6975,
+  "t_377_cuentas_s": 4.6746,
+  "carga": [
+   {
+    "tau": 1,
+    "t_s": 4.7,
+    "v": 3.16,
+    "pct": 63.2,
+    "adc": 647
+   },
+   {
+    "tau": 2,
+    "t_s": 9.4,
+    "v": 4.323,
+    "pct": 86.5,
+    "adc": 885
+   },
+   {
+    "tau": 3,
+    "t_s": 14.1,
+    "v": 4.75,
+    "pct": 95.0,
+    "adc": 972
+   },
+   {
+    "tau": 4,
+    "t_s": 18.8,
+    "v": 4.907,
+    "pct": 98.1,
+    "adc": 1005
+   },
+   {
+    "tau": 5,
+    "t_s": 23.5,
+    "v": 4.965,
+    "pct": 99.3,
+    "adc": 1016
+   }
+  ],
+  "descarga": [
+   {
+    "tau": 1,
+    "v": 1.836,
+    "pct": 36.7,
+    "adc": 375
+   },
+   {
+    "tau": 2,
+    "v": 0.675,
+    "pct": 13.5,
+    "adc": 138
+   },
+   {
+    "tau": 3,
+    "v": 0.248,
+    "pct": 5.0,
+    "adc": 50
+   },
+   {
+    "tau": 4,
+    "v": 0.091,
+    "pct": 1.8,
+    "adc": 18
+   },
+   {
+    "tau": 5,
+    "v": 0.034,
+    "pct": 0.7,
+    "adc": 6
+   }
+  ],
+  "corriente_inicial_ma": 0.5,
+  "final_v": 4.9906
+ },
+ "rapido": {
+  "nombre": "rapido",
+  "r_ohm": 10000.0,
+  "c_uf": 10.0,
+  "tau_teorico_s": 0.1,
+  "t_63_s": 0.1,
+  "t_37_s": 0.0997,
+  "t_647_cuentas_s": 0.0999,
+  "t_377_cuentas_s": 0.0994,
+  "carga": [
+   {
+    "tau": 1,
+    "t_s": 0.1,
+    "v": 3.16,
+    "pct": 63.2,
+    "adc": 647
+   },
+   {
+    "tau": 2,
+    "t_s": 0.2,
+    "v": 4.323,
+    "pct": 86.5,
+    "adc": 885
+   },
+   {
+    "tau": 3,
+    "t_s": 0.3,
+    "v": 4.75,
+    "pct": 95.0,
+    "adc": 972
+   },
+   {
+    "tau": 4,
+    "t_s": 0.4,
+    "v": 4.907,
+    "pct": 98.1,
+    "adc": 1005
+   },
+   {
+    "tau": 5,
+    "t_s": 0.5,
+    "v": 4.965,
+    "pct": 99.3,
+    "adc": 1016
+   }
+  ],
+  "descarga": [
+   {
+    "tau": 1,
+    "v": 1.834,
+    "pct": 36.7,
+    "adc": 375
+   },
+   {
+    "tau": 2,
+    "v": 0.675,
+    "pct": 13.5,
+    "adc": 138
+   },
+   {
+    "tau": 3,
+    "v": 0.248,
+    "pct": 5.0,
+    "adc": 50
+   },
+   {
+    "tau": 4,
+    "v": 0.091,
+    "pct": 1.8,
+    "adc": 18
+   },
+   {
+    "tau": 5,
+    "v": 0.034,
+    "pct": 0.7,
+    "adc": 6
+   }
+  ],
+  "corriente_inicial_ma": 0.5,
+  "final_v": 4.9866
+ },
+ "tolerancia_t63_s": {
+  "376uF": 3.7597,
+  "564uF": 5.6395
+ },
+ "fuga_1uA": {
+  "v_cap_lleno": 4.9811,
+  "v_adc_lleno": 4.9706,
+  "caida_r2_mv": 10.5,
+  "cuentas": 3
+ },
+ "umbral_63": {
+  "v": 3.16,
+  "cuentas": 647
+ },
+ "umbral_37": {
+  "v": 1.84,
+  "cuentas": 377
+ },
+ "adc_lectura_us": 104,
+ "nota": "Rain 100 MOhm típico; fuga máx. 1 uA (hoja ATmega328P 7810D). Fuente ideal de 5 V como pin digital (a 0,5 mA la caída interna del pin es despreciable)."
+}
