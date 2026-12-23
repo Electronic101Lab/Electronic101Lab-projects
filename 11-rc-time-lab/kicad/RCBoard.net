@@ -1,0 +1,1207 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\11_RCTimeLab\\07_KiCad\\RCTimeLab_RCBoard_revA_KiCad\\RCBoard.kicad_sch")
+		(date "2026-12-23T01:05:58")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "RC Time Board - two RC timers")
+				(company)
+				(rev "A")
+				(date "2026-12-23")
+				(source "RCBoard.kicad_sch")
+				(comment
+					(number "1")
+					(value "Electronic101Lab - the capacitor in time")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "470uF 16V")
+			(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
+			(fields
+				(field
+					(name "MPN") "UHE1C471MPD")
+				(field
+					(name "Fabricante") "Nichicon")
+				(field
+					(name "DigiKey") "493-1522-ND")
+				(field
+					(name "Nota") "Slow RC: 470 uF 16 V electrolytic +-20 %; + to SLOW_SENSE; observe polarity")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "UHE1C471MPD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Nichicon")
+			)
+			(property
+				(name "DigiKey")
+				(value "493-1522-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Slow RC: 470 uF 16 V electrolytic +-20 %; + to SLOW_SENSE; observe polarity")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fe4a3ace-1fe4-49fa-b945-bc1c80969cc0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "10uF 50V")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(fields
+				(field
+					(name "MPN") "ECA-1HM100")
+				(field
+					(name "Fabricante") "Panasonic")
+				(field
+					(name "DigiKey") "P5178-ND")
+				(field
+					(name "Nota") "Fast RC: 10 uF 50 V electrolytic +-20 %; + to FAST_SENSE; observe polarity")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "ECA-1HM100")
+			)
+			(property
+				(name "Fabricante")
+				(value "Panasonic")
+			)
+			(property
+				(name "DigiKey")
+				(value "P5178-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Fast RC: 10 uF 50 V electrolytic +-20 %; + to FAST_SENSE; observe polarity")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "70d31627-45c7-4628-b81e-b15e3fe86a59")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "Red")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "CHARGING LED (D9), 5 mm red; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "CHARGING LED (D9), 5 mm red; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "65963935-3b1a-4026-8a03-6812101f275c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "UNO")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC004SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC004SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 SLOW_DRIVE (D7), 2 SLOW_SENSE (A0), 3 FAST_DRIVE (D8), 4 FAST_SENSE (A1); jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC004SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC004SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 SLOW_DRIVE (D7), 2 SLOW_SENSE (A0), 3 FAST_DRIVE (D8), 4 FAST_SENSE (A1); jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2759a9e9-c322-4e69-8af7-d8245f743598")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "UNO")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC002SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC002SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 LED (D9), 2 GND; jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC002SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC002SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 LED (D9), 2 GND; jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a8ebc7dc-dad0-4d77-a83d-c9da6f871a48")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "Slow RC: the R of tau = R x C (10k x 470uF = 4.7 s)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Slow RC: the R of tau = R x C (10k x 470uF = 4.7 s)")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c63fd2c7-55b1-436c-b0c7-560d58d83a94")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "Slow RC: series resistor to A0 (protects the pin if the UNO is unplugged with C1 charged)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Slow RC: series resistor to A0 (protects the pin if the UNO is unplugged with C1 charged)")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cd90cd99-8d4f-4e6b-a67a-3ca1ce60767f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "Fast RC: the R of tau = R x C (10k x 10uF = 0.1 s)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Fast RC: the R of tau = R x C (10k x 10uF = 0.1 s)")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0e7072fb-ffd5-432c-8bfa-ded892d448f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-10K")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "13-CFR-25JB-52-10K-ND")
+				(field
+					(name "Nota") "Fast RC: series resistor to A1 (protects the pin if the UNO is unplugged with C2 charged)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-10K")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "13-CFR-25JB-52-10K-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Fast RC: series resistor to A1 (protects the pin if the UNO is unplugged with C2 charged)")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0fe0eb1c-82ec-438f-a266-7f4c6cefd3aa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "D1 current")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "D1 current")
+			)
+			(property
+				(name "Sheetname")
+				(value "RCBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RCBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c503ee2b-7834-42ea-b78e-758b235ddc86")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "FAST_DRIVE")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "FAST_SENSE")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "LED")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(C1-Pad1)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(C2-Pad1)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "SLOW_DRIVE")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "SLOW_SENSE")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+	)
+)
