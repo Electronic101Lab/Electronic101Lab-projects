@@ -17,6 +17,7 @@ Click a folder, or use **Code → Download ZIP** to get everything at once.
 | 08 | [555 Timer Blinker](08-timer-555-blinker/) | An NE555 in astable mode blinks two LEDs with no microcontroller; the blink formula checked by simulation, plus 2 optional UNO sketches that measure it | Rev. A, designed and simulated, not built yet |
 | 09 | [ADC Explorer](09-adc-explorer/) | Arduino `analogRead()`: a knob and an LDR light sensor as voltage dividers on A0/A1, a 4-LED bar on D3..D6, 3 sketches (raw counts, volts, LED bar) | Rev. A, designed and simulated, not built yet |
 | 10 | [LED Bandgap Board](10-led-bandgap/) | Why a red LED drops 1.9 V and a blue one 3 V: energy bands explained, 5 LED colors whose forward voltage the UNO reads on A0..A4, 3 sketches (color scan, photon energy, two currents) | Rev. A, designed and simulated, not built yet |
+| 11 | [RC Time Board](11-rc-time-lab/) | The capacitor in time: the UNO charges a slow RC (4.7 s) and a fast RC (0.1 s) from D7/D8 and reads them on A0/A1; the charging curve, tau = R × C and the 63.2 %, 3 sketches (Serial Plotter curve, measure tau with micros(), capacitance meter) | Rev. A, designed and simulated, not built yet |
 
 **License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
 Build it, change it, even sell it — just credit Electronic101Lab.
