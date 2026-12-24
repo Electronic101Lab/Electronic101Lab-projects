@@ -1,0 +1,59 @@
+{
+ "f_uno_hz": 490.2,
+ "f_rapida_hz": 25000.0,
+ "vf_1n5819_1a": 0.419,
+ "flancos": {
+  "compuerta_10_90_ns": 1730.5,
+  "drenador_cae_90_10_ns": 289.1
+ },
+ "vds_on_banco_mv": 1.56,
+ "led": {
+  "25": {
+   "promedio_ma": 18.54,
+   "encendido_ma": 74.08
+  },
+  "50": {
+   "promedio_ma": 37.06,
+   "encendido_ma": 74.08
+  },
+  "75": {
+   "promedio_ma": 55.57,
+   "encendido_ma": 74.08
+  },
+  "100": {
+   "promedio_ma": 74.07,
+   "encendido_ma": 74.07
+  }
+ },
+ "motor": {
+  "490hz": {
+   "min_ma": -0.0,
+   "max_ma": 415.9,
+   "promedio_ma": 205.3,
+   "rizado_ma": 416.0,
+   "diodo_max_ma": 412.9,
+   "p_mosfet_mw": 76.66
+  },
+  "25khz": {
+   "min_ma": 175.8,
+   "max_ma": 228.1,
+   "promedio_ma": 202.1,
+   "rizado_ma": 52.3,
+   "diodo_max_ma": 226.3,
+   "p_mosfet_mw": 517.56
+  },
+  "100": {
+   "corriente_ma": 415.9,
+   "vds_mv": 8.75,
+   "rds_on_mohm": 21.0,
+   "p_mosfet_mw": 3.64,
+   "subida_temp_c": 0.23
+  }
+ },
+ "sin_diodo": {
+  "pico_drenador_v": 55.3
+ },
+ "con_diodo": {
+  "pico_drenador_v": 5.36
+ }
+}
