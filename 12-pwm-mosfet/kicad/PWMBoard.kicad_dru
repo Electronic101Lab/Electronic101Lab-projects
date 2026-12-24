@@ -1,0 +1,66 @@
+(version 1)
+# Reglas JLCPCB (placa rígida FR-4, cobre exterior 1 oz, interior 0,5/1 oz).
+# Fuente: https://jlcpcb.com/capabilities/pcb-capabilities, leída el 29 nov 2026.
+# Detalle y tablas: references/jlcpcb_capacidades.md. Copiar como <placa>.kicad_dru junto al .kicad_pro.
+# Los mínimos generales (pista, separación, vía, agujero, borde, serigrafía, tirita de máscara) van en
+# Board Setup > Constraints con scripts/minimos_jlcpcb.py; aquí solo las reglas condicionales.
+# OJO (probado en KiCad 10.0.8): una regla propia de tipo 'clearance' REEMPLAZA a la de la clase de red (puede
+# aflojarla). Por eso aquí las separaciones van como physical_clearance / physical_hole_clearance, que se
+# comprueban aparte y nunca bajan la clase. No agregar reglas 'clearance' generales en este archivo.
+# minimos_jlcpcb.py ajusta solo: anillo PTH 0.18 en <= 2 capas, vía 0.10 con --microvia, 2 oz.
+
+# --- Taladrado ---
+(rule "JLC agujero de via"
+  (constraint hole_size (min 0.15mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "JLC via anillo (diametro = agujero + 0,1)"
+  (constraint annular_width (min 0.05mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "JLC agujero PTH maximo"
+  (constraint hole_size (max 6.3mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "JLC anillo PTH"
+  (constraint annular_width (min 0.18mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "JLC NPTH minimo"
+  (constraint hole_size (min 0.5mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+(rule "JLC agujero a agujero entre pads"
+  (constraint hole_to_hole (min 0.45mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+# --- Agujero a cobre ---
+(rule "JLC agujero PTH a cobre (exterior)"
+  (layer outer)
+  (constraint physical_hole_clearance (min 0.28mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Net != B.Net"))
+
+(rule "JLC agujero PTH a cobre (interior)"
+  (layer inner)
+  (constraint physical_hole_clearance (min 0.3mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Net != B.Net"))
+
+(rule "JLC NPTH a cobre"
+  (constraint physical_hole_clearance (min 0.2mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+# --- Pads SMD de distinta red ---
+(rule "JLC pad SMD a pad SMD"
+  (constraint physical_clearance (min 0.15mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Net != B.Net"))
+
+# --- Serigrafía ---
+(rule "JLC texto serigrafia F"
+  (layer "F.Silkscreen")
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm)))
+
+(rule "JLC texto serigrafia B"
+  (layer "B.Silkscreen")
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm)))
