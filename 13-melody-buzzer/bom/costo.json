@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-26",
+ "partes_una_placa": 4.63,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 64 x 44 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 8.63,
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09",
+ "con_uno": 36.23,
+ "mas_caro": {
+  "ref": "BZ2",
+  "mpn": "CMI-1295-05TH",
+  "usd": 1.39
+ },
+ "buzzers": {
+  "pasivo": 0.85,
+  "activo": 1.39
+ },
+ "fechas_precios": {
+  "2026-12-11": [
+   "J1",
+   "J2",
+   "Q1",
+   "Q2",
+   "D1",
+   "D2",
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "2026-12-21": [
+   "BZ1"
+  ],
+  "2026-12-26": [
+   "BZ2"
+  ],
+  "2026-12-01": [
+   "D3",
+   "SW1"
+  ]
+ },
+ "nota": "USD sin envío ni impuestos; precios de DigiKey a cantidad 1. El del 26-dic se leyó en la ficha de DigiKey a través del buscador."
+}
