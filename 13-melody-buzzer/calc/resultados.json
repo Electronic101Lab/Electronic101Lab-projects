@@ -1,0 +1,206 @@
+{
+ "fuente": "Tone.cpp, Arduino AVR core 1.8.8 (arduino:avr), Timer2, F_CPU 16 MHz",
+ "a4": {
+  "pedida": 440,
+  "prescaler": 128,
+  "ocr": 141,
+  "real": 440.14
+ },
+ "escala": [
+  {
+   "pedida": 523,
+   "prescaler": 64,
+   "ocr": 238,
+   "real": 523.01,
+   "nota": "C5",
+   "exacta": 523.25,
+   "error_cents": -0.8,
+   "onda_us": 1912,
+   "medio_us": 956
+  },
+  {
+   "pedida": 587,
+   "prescaler": 64,
+   "ocr": 211,
+   "real": 589.62,
+   "nota": "D5",
+   "exacta": 587.33,
+   "error_cents": 6.7,
+   "onda_us": 1703,
+   "medio_us": 851
+  },
+  {
+   "pedida": 659,
+   "prescaler": 64,
+   "ocr": 188,
+   "real": 661.38,
+   "nota": "E5",
+   "exacta": 659.26,
+   "error_cents": 5.6,
+   "onda_us": 1517,
+   "medio_us": 758
+  },
+  {
+   "pedida": 698,
+   "prescaler": 64,
+   "ocr": 178,
+   "real": 698.32,
+   "nota": "F5",
+   "exacta": 698.46,
+   "error_cents": -0.3,
+   "onda_us": 1432,
+   "medio_us": 716
+  },
+  {
+   "pedida": 784,
+   "prescaler": 64,
+   "ocr": 158,
+   "real": 786.16,
+   "nota": "G5",
+   "exacta": 783.99,
+   "error_cents": 4.8,
+   "onda_us": 1275,
+   "medio_us": 637
+  },
+  {
+   "pedida": 880,
+   "prescaler": 64,
+   "ocr": 141,
+   "real": 880.28,
+   "nota": "A5",
+   "exacta": 880.0,
+   "error_cents": 0.6,
+   "onda_us": 1136,
+   "medio_us": 568
+  },
+  {
+   "pedida": 988,
+   "prescaler": 32,
+   "ocr": 252,
+   "real": 988.14,
+   "nota": "B5",
+   "exacta": 987.77,
+   "error_cents": 0.7,
+   "onda_us": 1012,
+   "medio_us": 506
+  },
+  {
+   "pedida": 1047,
+   "prescaler": 32,
+   "ocr": 237,
+   "real": 1050.42,
+   "nota": "C6",
+   "exacta": 1046.5,
+   "error_cents": 6.5,
+   "onda_us": 955,
+   "medio_us": 477
+  }
+ ],
+ "melodia": {
+  "eventos": [
+   {
+    "t_ms": 0,
+    "hz": 523,
+    "real": 523.01,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 400,
+    "hz": 523,
+    "real": 523.01,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 800,
+    "hz": 784,
+    "real": 786.16,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 1200,
+    "hz": 784,
+    "real": 786.16,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 1600,
+    "hz": 880,
+    "real": 880.28,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 2000,
+    "hz": 880,
+    "real": 880.28,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 2400,
+    "hz": 784,
+    "real": 786.16,
+    "suena_ms": 720,
+    "largo_ms": 800
+   },
+   {
+    "t_ms": 3200,
+    "hz": 698,
+    "real": 698.32,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 3600,
+    "hz": 698,
+    "real": 698.32,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 4000,
+    "hz": 659,
+    "real": 661.38,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 4400,
+    "hz": 659,
+    "real": 661.38,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 4800,
+    "hz": 587,
+    "real": 589.62,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 5200,
+    "hz": 587,
+    "real": 589.62,
+    "suena_ms": 360,
+    "largo_ms": 400
+   },
+   {
+    "t_ms": 5600,
+    "hz": 523,
+    "real": 523.01,
+    "suena_ms": 720,
+    "largo_ms": 800
+   }
+  ],
+  "total_ms": 6400,
+  "notas": 14,
+  "distintas": 6
+ },
+ "minimo_hz": 30.5,
+ "semitono": 1.0595
+}
