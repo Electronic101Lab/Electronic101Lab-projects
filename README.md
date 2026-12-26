@@ -19,6 +19,7 @@ Click a folder, or use **Code → Download ZIP** to get everything at once.
 | 10 | [LED Bandgap Board](10-led-bandgap/) | Why a red LED drops 1.9 V and a blue one 3 V: energy bands explained, 5 LED colors whose forward voltage the UNO reads on A0..A4, 3 sketches (color scan, photon energy, two currents) | Rev. A, designed and simulated, not built yet |
 | 11 | [RC Time Board](11-rc-time-lab/) | The capacitor in time: the UNO charges a slow RC (4.7 s) and a fast RC (0.1 s) from D7/D8 and reads them on A0/A1; the charging curve, tau = R × C and the 63.2 %, 3 sketches (Serial Plotter curve, measure tau with micros(), capacitance meter) | Rev. A, designed and simulated, not built yet |
 | 12 | [PWM MOSFET Board](12-pwm-mosfet/) | PWM for real: the UNO dims a bank of 8 LEDs and sets a DC motor's speed through two logic-level MOSFETs (IRLZ44N); duty cycle, 490 Hz vs 25 kHz, the flyback diode, 3 sketches (LED dimmer, motor speed, Timer1 at 25 kHz) | Rev. A, designed and simulated, not built yet |
+| 13 | [Melody Buzzer Board](13-melody-buzzer/) | Melodies with `tone()`: the UNO plays a tune on a passive buzzer and the same notes on an active one (which can't); how a frequency makes a note, the real frequencies of tone(), 3 sketches (scale, Twinkle Twinkle, active vs passive) | Rev. A, designed, not built yet |
 
 **License:** hardware under CERN-OHL-P-2.0 (`LICENSE`), code under MIT (`LICENSE` inside each `firmware/` folder).
 Build it, change it, even sell it — just credit Electronic101Lab.
