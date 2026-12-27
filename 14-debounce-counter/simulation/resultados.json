@@ -1,0 +1,95 @@
+{
+ "modelo": "rebote modelado dentro de los 5 ms max de Omron B3F; NO medido",
+ "umbrales_v": {
+  "VIL": 1.5,
+  "VIH": 3.0
+ },
+ "toques": [
+  {
+   "toque": 1,
+   "raw_cuentas": 4,
+   "raw_cuentas_apretar": 3,
+   "raw_micros_relativos": [
+    0,
+    212,
+    588,
+    150300
+   ],
+   "raw_total_tras": 4,
+   "rc_cuentas": 1,
+   "rc_retardo_ms": 12.32,
+   "rc_vuelve_high_ms": 100.9,
+   "rc_minimo_v_al_soltar": 0.0,
+   "rebote_apretar_us": 588,
+   "rebote_soltar_us": 420
+  },
+  {
+   "toque": 2,
+   "raw_cuentas": 3,
+   "raw_cuentas_apretar": 3,
+   "raw_micros_relativos": [
+    0,
+    180,
+    716
+   ],
+   "raw_total_tras": 7,
+   "rc_cuentas": 1,
+   "rc_retardo_ms": 11.41,
+   "rc_vuelve_high_ms": 100.8,
+   "rc_minimo_v_al_soltar": 0.0,
+   "rebote_apretar_us": 716,
+   "rebote_soltar_us": 0
+  },
+  {
+   "toque": 3,
+   "raw_cuentas": 4,
+   "raw_cuentas_apretar": 4,
+   "raw_micros_relativos": [
+    0,
+    148,
+    452,
+    1104
+   ],
+   "raw_total_tras": 11,
+   "rc_cuentas": 1,
+   "rc_retardo_ms": 11.66,
+   "rc_vuelve_high_ms": 100.8,
+   "rc_minimo_v_al_soltar": 0.0,
+   "rebote_apretar_us": 1104,
+   "rebote_soltar_us": 0
+  }
+ ],
+ "raw_total": 11,
+ "rc_total": 3,
+ "software": {
+  "debounce_ms": 20,
+  "cuentas": [
+   {
+    "t": 0.12,
+    "count": 1,
+    "raw_edges": 4
+   },
+   {
+    "t": 0.52,
+    "count": 2,
+    "raw_edges": 8
+   },
+   {
+    "t": 0.921,
+    "count": 3,
+    "raw_edges": 12
+   }
+  ],
+  "flancos_crudos": 12
+ },
+ "tau_ms": {
+  "apretar": 10.0,
+  "soltar": 110.00000000000001
+ },
+ "rc_teorico_ms": {
+  "low": 12.04,
+  "high": 100.8
+ },
+ "corriente_descarga_ma": 5.0,
+ "corriente_pullup_ma": 0.5
+}
