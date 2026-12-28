@@ -1,0 +1,10 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"D1","RGB CC","LED_D5.0mm-4_RGB_Staggered_E101",40.000000,-9.000000,0.000000,top
+"J1","UNO ANALOG","PinHeader_1x04_P2.54mm_Vertical",3.500000,-5.000000,0.000000,top
+"J2","UNO PWM","PinHeader_1x04_P2.54mm_Vertical",3.500000,-24.000000,0.000000,top
+"R1","330","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",16.000000,-5.000000,0.000000,top
+"R2","150","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",16.000000,-10.000000,0.000000,top
+"R3","150","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",16.000000,-15.000000,0.000000,top
+"RV1","10k RED","Potentiometer_Bourns_3386W_Horizontal",18.000000,-33.500000,0.000000,top
+"RV2","10k GREEN","Potentiometer_Bourns_3386W_Horizontal",32.000000,-33.500000,0.000000,top
+"RV3","10k BLUE","Potentiometer_Bourns_3386W_Horizontal",46.000000,-33.500000,0.000000,top
