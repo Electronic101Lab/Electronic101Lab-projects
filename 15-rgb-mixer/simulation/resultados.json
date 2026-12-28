@@ -1,0 +1,198 @@
+{
+ "modelos": {
+  "rojo": {
+   "IS": 5.810030985687611e-28,
+   "N": 1.2,
+   "RS": 3.8,
+   "error": 1.5912536663518373e-05
+  },
+  "verde": {
+   "IS": 2.3007211658213475e-11,
+   "N": 5.3,
+   "RS": 24.0,
+   "error": 6.780491504000071e-07
+  },
+  "azul": {
+   "IS": 1.0716887689636088e-07,
+   "N": 9.9,
+   "RS": 9.7,
+   "error": 2.7367523590013424e-06
+  }
+ },
+ "puntos_hoja": {
+  "rojo": [
+   [
+    1.8,
+    5.0
+   ],
+   [
+    1.9,
+    20.0
+   ],
+   [
+    1.95,
+    30.0
+   ]
+  ],
+  "verde": [
+   [
+    2.75,
+    5.0
+   ],
+   [
+    3.3,
+    20.0
+   ],
+   [
+    3.45,
+    25.0
+   ]
+  ],
+  "azul": [
+   [
+    2.8,
+    5.0
+   ],
+   [
+    3.3,
+    20.0
+   ],
+   [
+    3.5,
+    30.0
+   ]
+  ]
+ },
+ "iv_tip_mcd_20mA": {
+  "rojo": 1300,
+  "verde": 3600,
+  "azul": 900
+ },
+ "imax_mA": {
+  "rojo": 30,
+  "verde": 25,
+  "azul": 30
+ },
+ "propio": {
+  "rojo": {
+   "mA": 9.58,
+   "VF": 1.839,
+   "mcd": 623,
+   "dentro_max": true
+  },
+  "verde": {
+   "mA": 12.87,
+   "VF": 3.07,
+   "mcd": 2316,
+   "dentro_max": true
+  },
+  "azul": {
+   "mA": 12.59,
+   "VF": 3.111,
+   "mcd": 567,
+   "dentro_max": true
+  }
+ },
+ "igual150": {
+  "rojo": {
+   "mA": 20.64,
+   "VF": 1.904,
+   "mcd": 1341,
+   "dentro_max": true
+  },
+  "verde": {
+   "mA": 12.87,
+   "VF": 3.07,
+   "mcd": 2316,
+   "dentro_max": true
+  },
+  "azul": {
+   "mA": 12.59,
+   "VF": 3.111,
+   "mcd": 567,
+   "dentro_max": true
+  }
+ },
+ "compartida": {
+  "rojo": {
+   "mA": 20.44,
+   "VF": 1.903,
+   "mcd": 1329,
+   "dentro_max": true
+  },
+  "verde": {
+   "mA": 0.02,
+   "VF": 1.903,
+   "mcd": 4,
+   "dentro_max": true
+  },
+  "azul": {
+   "mA": 0.18,
+   "VF": 1.903,
+   "mcd": 8,
+   "dentro_max": true
+  }
+ },
+ "chequeo_ajuste": {
+  "rojo": [
+   {
+    "V": 1.8,
+    "hoja_mA": 5.0,
+    "modelo_mA": 4.9
+   },
+   {
+    "V": 1.9,
+    "hoja_mA": 20.0,
+    "modelo_mA": 19.8
+   },
+   {
+    "V": 1.95,
+    "hoja_mA": 30.0,
+    "modelo_mA": 29.66
+   }
+  ],
+  "verde": [
+   {
+    "V": 2.75,
+    "hoja_mA": 5.0,
+    "modelo_mA": 4.97
+   },
+   {
+    "V": 3.3,
+    "hoja_mA": 20.0,
+    "modelo_mA": 19.95
+   },
+   {
+    "V": 3.45,
+    "hoja_mA": 25.0,
+    "modelo_mA": 24.92
+   }
+  ],
+  "azul": [
+   {
+    "V": 2.8,
+    "hoja_mA": 5.0,
+    "modelo_mA": 4.98
+   },
+   {
+    "V": 3.3,
+    "hoja_mA": 20.0,
+    "modelo_mA": 19.92
+   },
+   {
+    "V": 3.5,
+    "hoja_mA": 30.0,
+    "modelo_mA": 29.86
+   }
+  ]
+ },
+ "pwm": {
+  "valor": 64,
+  "frecuencia_hz": 490,
+  "periodo_ms": 2.041,
+  "alto_ms": 0.512,
+  "ciclo": 0.251,
+  "pico_mA": 9.58,
+  "promedio_mA": 2.41
+ }
+}
