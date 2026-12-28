@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-28",
+ "partes_una_placa": 6.44,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 60 x 40 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 10.44,
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09",
+ "con_uno": 38.04,
+ "mas_caro": {
+  "ref": "RV1/RV2/RV3",
+  "mpn": "3386W-1-103LF",
+  "usd": 1.36
+ },
+ "led_rgb": 1.85,
+ "perillas": 4.08,
+ "resistencias": 0.31,
+ "fechas_precios": {
+  "2026-12-09": [
+   "J1",
+   "J2",
+   "RV1",
+   "RV2",
+   "RV3"
+  ],
+  "2026-12-11": [
+   "R1"
+  ],
+  "2026-12-28": [
+   "R2",
+   "R3",
+   "D1"
+  ]
+ },
+ "urls_nuevas": {
+  "D1": "https://www.digikey.com/en/products/detail/kingbright/WP154A4SUREQBFZGC/3084119",
+  "R2": "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-150R/469"
+ },
+ "nota": "USD sin envío ni impuestos; precios de DigiKey a cantidad 1. Los del 28-dic se leyeron en la ficha de DigiKey US a través del buscador; el resto, de BOM anteriores del canal."
+}
