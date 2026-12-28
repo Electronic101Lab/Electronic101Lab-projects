@@ -1,0 +1,22 @@
+{
+ "tamano": [60, 40],
+ "capas": 2,
+ "fabricante": {"nombre": "JLCPCB", "capas": 2, "espesor_mm": 1.6, "cobre_oz": 1, "mascara": "negra", "acabado": "HASL sin plomo"},
+ "clases_red": {
+  "Default": {"ancho": 0.3, "separacion": 0.2, "via": [0.6, 0.3]},
+  "ALIM": {"ancho": 0.6, "separacion": 0.25, "via": [0.8, 0.4], "redes": ["GND", "+5V"]}
+ },
+ "reglas": {"separacion_min": 0.2, "pista_min": 0.2, "via_min": 0.6, "taladro_min": 0.3, "anillo_min": 0.13, "borde_cobre": 0.5},
+ "margen_colocacion": 1.2,
+ "fijos": {
+  "J1": [3.5, 5.0, 0], "J2": [3.5, 24.0, 0],
+  "R1": [16.0, 5.0, 0], "R2": [16.0, 10.0, 0], "R3": [16.0, 15.0, 0],
+  "D1": [40.0, 9.0, 0],
+  "RV1": [18.0, 33.5, 0], "RV2": [32.0, 33.5, 0], "RV3": [46.0, 33.5, 0]
+ },
+ "modelos_3d": {"D1": {"archivo": "${KIPRJMOD}/MixerBoard.3dshapes/LED_D5.0mm-4_RGB_Staggered_Clear.step", "fuente": "copia del oficial LED_D5.0mm-4_RGB_Staggered_Pins.step con la lente transparente (water clear) en vez de roja"}},
+ "capas_plano": [],
+ "capas_relleno": ["F.Cu", "B.Cu"],
+ "dominios": [{"nombre": "placa", "plano": "GND", "region": [1.0, 1.0, 59.0, 39.0], "por_defecto": true,
+   "poligono_plano": [[0.3, 0.3], [59.7, 0.3], [59.7, 39.7], [0.3, 39.7]]}]
+}

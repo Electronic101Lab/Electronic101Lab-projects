@@ -1,0 +1,1183 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\15_RGBMixer\\07_KiCad\\RGBMixer_MixerBoard_revA_KiCad\\MixerBoard.kicad_sch")
+		(date "2026-12-28T01:19:59")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "RGB Mixer Board - three knobs mix red, green and blue")
+				(company)
+				(rev "A")
+				(date "2026-12-28")
+				(source "MixerBoard.kicad_sch")
+				(comment
+					(number "1")
+					(value "Electronic101Lab - mix any color with an RGB LED")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "RGB CC")
+			(footprint "e101:LED_D5.0mm-4_RGB_Staggered_E101")
+			(fields
+				(field
+					(name "MPN") "WP154A4SUREQBFZGC")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1615-ND")
+				(field
+					(name "Nota") "5 mm full color LED, common cathode, water clear; pin 1 red anode, 2 common cathode (longest lead), 3 blue anode, 4 green anode; staggered holes (legs fan out, datasheet: bend at least 3 mm below the lens); VF typ at 20 mA: red 1.9 V, blue 3.3 V, green 3.3 V")
+				(field
+					(name "Footprint") "e101:LED_D5.0mm-4_RGB_Staggered_E101")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED_RKBG")
+				(description "RGB LED, red/cathode/blue/green")
+			)
+			(property
+				(name "MPN")
+				(value "WP154A4SUREQBFZGC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1615-ND")
+			)
+			(property
+				(name "Nota")
+				(value "5 mm full color LED, common cathode, water clear; pin 1 red anode, 2 common cathode (longest lead), 3 blue anode, 4 green anode; staggered holes (legs fan out, datasheet: bend at least 3 mm below the lens); VF typ at 20 mA: red 1.9 V, blue 3.3 V, green 3.3 V")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED RGB diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fb5ce6d0-ca12-4801-8aec-d00a1e965f6f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "UNO ANALOG")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC004SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC004SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 5V, 2 KNOB_R (A0), 3 KNOB_G (A1), 4 KNOB_B (A2); jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC004SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC004SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 5V, 2 KNOB_R (A0), 3 KNOB_G (A1), 4 KNOB_B (A2); jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "55fbe404-0055-412a-9991-7f3ec0027a01")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "UNO PWM")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC004SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC004SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 PWM_R (D9), 2 PWM_G (D10), 3 PWM_B (D11), 4 GND; jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC004SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC004SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 PWM_R (D9), 2 PWM_G (D10), 3 PWM_B (D11), 4 GND; jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a9e59064-4d4f-4c8b-9a2e-7cdff6731394")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "Red chip current: about 9.6 mA from D9 (ngspice, red VF 1.84 V)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Red chip current: about 9.6 mA from D9 (ngspice, red VF 1.84 V)")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fba07184-3613-44c9-8c88-0b8e924e4e5d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "150")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-150R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "150QBK-ND")
+				(field
+					(name "Nota") "Green chip current: about 12.9 mA from D10 (ngspice, green VF 3.07 V)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-150R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "150QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Green chip current: about 12.9 mA from D10 (ngspice, green VF 3.07 V)")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "22fb1335-54d4-47b2-8807-ec744dc6fb5f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "150")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-150R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "150QBK-ND")
+				(field
+					(name "Nota") "Blue chip current: about 12.6 mA from D11 (ngspice, blue VF 3.11 V)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-150R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "150QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Blue chip current: about 12.6 mA from D11 (ngspice, blue VF 3.11 V)")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b4bbd638-d8ff-43a6-9147-15190aa75ad8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RV1")
+			(value "10k RED")
+			(footprint "Potentiometer_THT:Potentiometer_Bourns_3386W_Horizontal")
+			(fields
+				(field
+					(name "MPN") "3386W-1-103LF")
+				(field
+					(name "Fabricante") "Bourns Inc.")
+				(field
+					(name "DigiKey") "3386W-103LF-ND")
+				(field
+					(name "Nota") "Red knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A0")
+				(field
+					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3386W_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Potentiometer")
+				(description "Potentiometer")
+			)
+			(property
+				(name "MPN")
+				(value "3386W-1-103LF")
+			)
+			(property
+				(name "Fabricante")
+				(value "Bourns Inc.")
+			)
+			(property
+				(name "DigiKey")
+				(value "3386W-103LF-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Red knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A0")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resistor variable")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Potentiometer*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "89993bc7-d99e-418e-85fc-57b39c446579")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RV2")
+			(value "10k GREEN")
+			(footprint "Potentiometer_THT:Potentiometer_Bourns_3386W_Horizontal")
+			(fields
+				(field
+					(name "MPN") "3386W-1-103LF")
+				(field
+					(name "Fabricante") "Bourns Inc.")
+				(field
+					(name "DigiKey") "3386W-103LF-ND")
+				(field
+					(name "Nota") "Green knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A1")
+				(field
+					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3386W_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Potentiometer")
+				(description "Potentiometer")
+			)
+			(property
+				(name "MPN")
+				(value "3386W-1-103LF")
+			)
+			(property
+				(name "Fabricante")
+				(value "Bourns Inc.")
+			)
+			(property
+				(name "DigiKey")
+				(value "3386W-103LF-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Green knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A1")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resistor variable")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Potentiometer*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ded9500-af34-46f6-85fe-d3f8f3585fe5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RV3")
+			(value "10k BLUE")
+			(footprint "Potentiometer_THT:Potentiometer_Bourns_3386W_Horizontal")
+			(fields
+				(field
+					(name "MPN") "3386W-1-103LF")
+				(field
+					(name "Fabricante") "Bourns Inc.")
+				(field
+					(name "DigiKey") "3386W-103LF-ND")
+				(field
+					(name "Nota") "Blue knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A2")
+				(field
+					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3386W_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Potentiometer")
+				(description "Potentiometer")
+			)
+			(property
+				(name "MPN")
+				(value "3386W-1-103LF")
+			)
+			(property
+				(name "Fabricante")
+				(value "Bourns Inc.")
+			)
+			(property
+				(name "DigiKey")
+				(value "3386W-103LF-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Blue knob: 10 k single-turn trimmer, side adjust; ends to +5V and GND, wiper to A2")
+			)
+			(property
+				(name "Sheetname")
+				(value "MixerBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "MixerBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resistor variable")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Potentiometer*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0ec7d082-44c7-4cc3-bbc5-f5fed5f9677c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED_RKBG")
+			(description "RGB LED, red/cathode/blue/green")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED_RKBG")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RGB LED, red/cathode/blue/green")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "RA")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "BA")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GA")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R_Potentiometer")
+			(description "Potentiometer")
+			(footprints
+				(fp "Potentiometer*")
+			)
+			(fields
+				(field
+					(name "Reference") "RV")
+				(field
+					(name "Value") "R_Potentiometer")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Potentiometer")
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Type") "POT")
+				(field
+					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV2")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV3")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "KNOB_B")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "KNOB_G")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "KNOB_R")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(D1-BA)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "BA_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D1-GA)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "GA_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(D1-RA)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "RA_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "PWM_B")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "PWM_G")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "PWM_R")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+	)
+)
