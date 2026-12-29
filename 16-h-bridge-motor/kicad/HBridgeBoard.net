@@ -1,0 +1,1691 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\16_HBridgeMotor\\07_KiCad\\HBridgeMotor_HBridgeBoard_revA_KiCad\\HBridgeBoard.kicad_sch")
+		(date "2026-12-29T02:55:03")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "H-Bridge Motor Board - forward, reverse, brake and coast")
+				(company)
+				(rev "A")
+				(date "2026-12-29")
+				(source "HBridgeBoard.kicad_sch")
+				(comment
+					(number "1")
+					(value "Electronic101Lab - reverse a DC motor with an H-bridge")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "MPN") "CL21A106KAYNNNE")
+				(field
+					(name "Fabricante") "Samsung Electro-Mechanics")
+				(field
+					(name "DigiKey") "1276-CL21A106KAYNNNECT-ND")
+				(field
+					(name "Nota") "VM ceramic bypass, 10 uF minimum (datasheet pin table), 25 V X5R 0805, next to U1 pin 12")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A106KAYNNNE")
+			)
+			(property
+				(name "Fabricante")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "DigiKey")
+				(value "1276-CL21A106KAYNNNECT-ND")
+			)
+			(property
+				(name "Nota")
+				(value "VM ceramic bypass, 10 uF minimum (datasheet pin table), 25 V X5R 0805, next to U1 pin 12")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "36dc2d74-ea9b-4fb4-961f-49fc34db3fd4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "2.2uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "MPN") "GRM21BR71A225KA01L")
+				(field
+					(name "Fabricante") "Murata Electronics")
+				(field
+					(name "DigiKey") "490-1696-1-ND")
+				(field
+					(name "Nota") "VINT bypass to GND, 2.2 uF 6.3 V minimum (datasheet); 10 V X7R 0805")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM21BR71A225KA01L")
+			)
+			(property
+				(name "Fabricante")
+				(value "Murata Electronics")
+			)
+			(property
+				(name "DigiKey")
+				(value "490-1696-1-ND")
+			)
+			(property
+				(name "Nota")
+				(value "VINT bypass to GND, 2.2 uF 6.3 V minimum (datasheet); 10 V X7R 0805")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9d5d6d1-760e-4893-aa93-b22e14af41e0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "MPN") "CL21B103KBANNNC")
+				(field
+					(name "Fabricante") "Samsung Electro-Mechanics")
+				(field
+					(name "DigiKey") "1276-1015-1-ND")
+				(field
+					(name "Nota") "Charge pump VCP to VM, 0.01 uF 16 V minimum X7R (datasheet); 50 V X7R 0805")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "CL21B103KBANNNC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "DigiKey")
+				(value "1276-1015-1-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Charge pump VCP to VM, 0.01 uF 16 V minimum X7R (datasheet); 50 V X7R 0805")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c8ee12c4-b22f-49c6-807e-c1d4abbbd52f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "470uF 16V")
+			(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
+			(fields
+				(field
+					(name "MPN") "UHE1C471MPD")
+				(field
+					(name "Fabricante") "Nichicon")
+				(field
+					(name "DigiKey") "493-1522-ND")
+				(field
+					(name "Nota") "Bulk 470 uF 16 V on VM: motor start-up and reversal current; observe polarity")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "UHE1C471MPD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Nichicon")
+			)
+			(property
+				(name "DigiKey")
+				(value "493-1522-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Bulk 470 uF 16 V on VM: motor start-up and reversal current; observe polarity")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b3645eaf-c23e-4969-8f3c-2c9f18c33102")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "FWD")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "FORWARD LED, 5 mm red: lights when MOT_A is higher than MOT_B; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "FORWARD LED, 5 mm red: lights when MOT_A is higher than MOT_B; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ed9311bc-7f33-47de-9909-0920c3e68bdf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "REV")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113GD")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1263-ND")
+				(field
+					(name "Nota") "REVERSE LED, 5 mm green: lights when MOT_B is higher than MOT_A; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113GD")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1263-ND")
+			)
+			(property
+				(name "Nota")
+				(value "REVERSE LED, 5 mm green: lights when MOT_B is higher than MOT_A; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aea21109-98f2-430e-8d8b-fd1fc181e91c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "VM 5V IN")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "1729128")
+				(field
+					(name "Fabricante") "Phoenix Contact")
+				(field
+					(name "DigiKey") "277-1247-ND")
+				(field
+					(name "Nota") "Motor supply in, 5 V (DRV8833 VM 2.7-10.8 V): pin 1 +5VP, pin 2 GND; MKDS 1,5/2-5,08 screw terminal")
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Screw_Terminal_01x02")
+				(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "1729128")
+			)
+			(property
+				(name "Fabricante")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "DigiKey")
+				(value "277-1247-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Motor supply in, 5 V (DRV8833 VM 2.7-10.8 V): pin 1 +5VP, pin 2 GND; MKDS 1,5/2-5,08 screw terminal")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "screw terminal")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TerminalBlock*:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ec123af9-ec72-4b03-a878-c28e07d60202")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "UNO PWM")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC003SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC003SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 AIN1 (D9), 2 AIN2 (D10), 3 GND; jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x03")
+				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC003SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC003SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 AIN1 (D9), 2 AIN2 (D10), 3 GND; jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2765148a-341c-41cd-a4a3-bdfd1f9b2a3b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "MOTOR")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "1729128")
+				(field
+					(name "Fabricante") "Phoenix Contact")
+				(field
+					(name "DigiKey") "277-1247-ND")
+				(field
+					(name "Nota") "DC motor (Adafruit 711, 130 size): 1 MOT_A (AOUT1), 2 MOT_B (AOUT2)")
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Screw_Terminal_01x02")
+				(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "1729128")
+			)
+			(property
+				(name "Fabricante")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "DigiKey")
+				(value "277-1247-ND")
+			)
+			(property
+				(name "Nota")
+				(value "DC motor (Adafruit 711, 130 size): 1 MOT_A (AOUT1), 2 MOT_B (AOUT2)")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "screw terminal")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TerminalBlock*:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9aaacaf2-de65-4296-a394-8044e45ae182")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "UNO CTRL")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC003SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC003SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 nSLEEP (D8), 2 nFAULT (D7, INPUT_PULLUP), 3 GND; jumper wires")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x03")
+				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC003SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC003SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 nSLEEP (D8), 2 nFAULT (D7, INPUT_PULLUP), 3 GND; jumper wires")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f60a21d7-2aca-44d1-b357-e3db9a6f43cb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "330")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "CFR-25JB-52-330R")
+				(field
+					(name "Fabricante") "YAGEO")
+				(field
+					(name "DigiKey") "330QBK-ND")
+				(field
+					(name "Nota") "Direction LEDs current: (5 - 1.9) V / 330 = 9.4 mA (FWD, red)")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CFR-25JB-52-330R")
+			)
+			(property
+				(name "Fabricante")
+				(value "YAGEO")
+			)
+			(property
+				(name "DigiKey")
+				(value "330QBK-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Direction LEDs current: (5 - 1.9) V / 330 = 9.4 mA (FWD, red)")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ac2eae54-0198-4530-9c14-4a1bb69f5681")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "DRV8833PWP")
+			(footprint "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm")
+			(fields
+				(field
+					(name "MPN") "DRV8833PWPR")
+				(field
+					(name "Fabricante") "Texas Instruments")
+				(field
+					(name "DigiKey") "296-29434-1-ND")
+				(field
+					(name "Nota") "Dual H-bridge, only bridge A used; 1.5 A RMS / 2 A peak per bridge at VM 5 V (PWP); RDS(on) HS 200 mohm + LS 160 mohm; PowerPAD to GND")
+				(field
+					(name "Footprint") "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Driver_Motor")
+				(part "DRV8833PWP")
+				(description "Dual H-Bridge Motor Driver, HTSSOP-16")
+			)
+			(property
+				(name "MPN")
+				(value "DRV8833PWPR")
+			)
+			(property
+				(name "Fabricante")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "DigiKey")
+				(value "296-29434-1-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Dual H-bridge, only bridge A used; 1.5 A RMS / 2 A peak per bridge at VM 5 V (PWP); RDS(on) HS 200 mohm + LS 160 mohm; PowerPAD to GND")
+			)
+			(property
+				(name "Sheetname")
+				(value "HBridgeBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HBridgeBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "H-bridge motor driver")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "HTSSOP*1EP*4.4x5mm*P0.65mm*EP3.4x5mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1e6ea4eb-c10e-494f-97f4-040fe0826af3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Screw_Terminal_01x02")
+			(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "TerminalBlock*:*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Screw_Terminal_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x03")
+			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x03")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Driver_Motor")
+			(part "DRV8833PWP")
+			(description "Dual H-Bridge Motor Driver, HTSSOP-16")
+			(docs "http://www.ti.com/lit/ds/symlink/drv8833.pdf")
+			(footprints
+				(fp "HTSSOP*1EP*4.4x5mm*P0.65mm*EP3.4x5mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DRV8833PWP")
+				(field
+					(name "Footprint") "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/drv8833.pdf")
+				(field
+					(name "Description") "Dual H-Bridge Motor Driver, HTSSOP-16")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~{SLEEP}")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "AOUT1")
+					(type "power_out")
+				)
+				(pin
+					(num "3")
+					(name "AISEN")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "AOUT2")
+					(type "power_out")
+				)
+				(pin
+					(num "5")
+					(name "BOUT2")
+					(type "power_out")
+				)
+				(pin
+					(num "6")
+					(name "BISEN")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "BOUT1")
+					(type "power_out")
+				)
+				(pin
+					(num "8")
+					(name "~{FAULT}")
+					(type "open_collector")
+				)
+				(pin
+					(num "9")
+					(name "BIN1")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "BIN2")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "VCP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "VM")
+					(type "power_in")
+				)
+				(pin
+					(num "13")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "14")
+					(name "VINT")
+					(type "power_out")
+				)
+				(pin
+					(num "15")
+					(name "AIN2")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "AIN1")
+					(type "input")
+				)
+				(pin
+					(num "17")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Driver_Motor")
+			(uri "${KICAD10_SYMBOL_DIR}/Driver_Motor.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5VP")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "VM_12")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "AIN1")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "AIN1_16")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "AIN2")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "AIN2_15")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "BIN2_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "GND_13")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "GND_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "AISEN_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "BISEN_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "BIN1_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "MOT_A")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "AOUT1_2")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "6")
+			(name "MOT_B")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "AOUT2_4")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(U1-VCP)")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "VCP_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(U1-VINT)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "VINT_14")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "10")
+			(name "nFAULT")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "~{FAULT}_8")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "11")
+			(name "nSLEEP")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "~{SLEEP}_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(U1-BOUT1-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "BOUT1_7")
+				(pintype "power_out+no_connect")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(U1-BOUT2-Pad5)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "BOUT2_5")
+				(pintype "power_out+no_connect")
+			)
+		)
+	)
+)
