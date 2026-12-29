@@ -1,0 +1,53 @@
+{
+ "fecha": "2026-12-29",
+ "partes_una_placa": 6.92,
+ "jlcpcb": {
+  "placas": 5,
+  "precio": 4.0,
+  "fecha_cotizacion": "2026-12-02",
+  "nota": "precio en línea de JLCPCB para 5 placas de 2 capas hasta 100 x 100 mm (cotizado el 01 y el 02-dic-2026 para las placas 04 y 05); esta placa mide 50 x 40 mm. Sin envío. No se pidió nada."
+ },
+ "placa_mas_5_pcb": 10.92,
+ "motor": 1.95,
+ "con_motor": 12.87,
+ "uno": 27.6,
+ "uno_fecha": "2026-12-09",
+ "con_uno": 38.52,
+ "mas_caro": {
+  "ref": "U1",
+  "mpn": "DRV8833PWPR",
+  "usd": 3.02
+ },
+ "drv8833": 3.02,
+ "bornes": 1.9,
+ "condensadores": 1.25,
+ "fechas_precios": {
+  "2026-12-29": [
+   "U1",
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "2026-12-23": [
+   "C4"
+  ],
+  "2026-12-11": [
+   "J1",
+   "J3",
+   "J2",
+   "J4",
+   "R1",
+   "D2"
+  ],
+  "2026-12-01": [
+   "D1"
+  ]
+ },
+ "urls_nuevas": {
+  "U1": "https://www.digikey.com/en/products/detail/texas-instruments/DRV8833PWPR/2743167",
+  "C1": "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549",
+  "C2": "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71A225KA01L/446245",
+  "C3": "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B103KBANNNC/3886673"
+ },
+ "nota": "USD sin envío ni impuestos; precios de DigiKey a cantidad 1. Los del 29-dic se leyeron en la ficha de DigiKey US a través del buscador; el resto, de BOM anteriores del canal."
+}
