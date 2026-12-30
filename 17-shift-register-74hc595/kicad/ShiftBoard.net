@@ -1,0 +1,2739 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\GameAIforDummy\\canales\\ElectronicforDummy\\proyectos\\17_ShiftRegister595\\07_KiCad\\ShiftRegister595_ShiftBoard_revA_KiCad\\ShiftBoard.kicad_sch")
+		(date "2026-12-30T01:09:02")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Shift Register Board - 8 LEDs + 7-segment from 3 Arduino pins")
+				(company)
+				(rev "A")
+				(date "2026-12-30")
+				(source "ShiftBoard.kicad_sch")
+				(comment
+					(number "1")
+					(value "Electronic101Lab - two chained 74HC595 shift registers")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm")
+			(fields
+				(field
+					(name "MPN") "C320C104K5R5TA")
+				(field
+					(name "Fabricante") "KEMET")
+				(field
+					(name "DigiKey") "399-4264-ND")
+				(field
+					(name "Nota") "U1 VCC bypass, next to pin 16")
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "C320C104K5R5TA")
+			)
+			(property
+				(name "Fabricante")
+				(value "KEMET")
+			)
+			(property
+				(name "DigiKey")
+				(value "399-4264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 VCC bypass, next to pin 16")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a4dc2783-6f8a-429b-9d50-c3bfdc4d0689")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm")
+			(fields
+				(field
+					(name "MPN") "C320C104K5R5TA")
+				(field
+					(name "Fabricante") "KEMET")
+				(field
+					(name "DigiKey") "399-4264-ND")
+				(field
+					(name "Nota") "U2 VCC bypass, next to pin 16")
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "C320C104K5R5TA")
+			)
+			(property
+				(name "Fabricante")
+				(value "KEMET")
+			)
+			(property
+				(name "DigiKey")
+				(value "399-4264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U2 VCC bypass, next to pin 16")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2cab705f-6931-42a8-ae8b-d6e422471696")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "Q0")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QA, 5 mm red, VF 1.9 V typ at 10 mA; pin 1 = K")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QA, 5 mm red, VF 1.9 V typ at 10 mA; pin 1 = K")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "48d34498-c4cf-4e2a-8e5e-8204d0b6ed36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "Q1")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QB, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QB, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8bb14df1-a059-41f7-b4a5-d55a023f7e58")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "Q2")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QC, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QC, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f9c7e534-3594-4ec0-9ac4-0edce181d8da")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "Q3")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QD, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QD, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b647a4e6-ed5e-4fef-b4f7-f85abf88e741")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "Q4")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QE, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QE, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "615a9cb2-933c-4771-8d98-34bd1684e925")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "Q5")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QF, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QF, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "96b64614-e46a-4d34-b356-9f3caae566b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "Q6")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QG, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QG, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f5d85bb1-8d12-4405-a307-87afb0044072")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "Q7")
+			(footprint "LED_THT:LED_D5.0mm")
+			(fields
+				(field
+					(name "MPN") "WP7113ID")
+				(field
+					(name "Fabricante") "Kingbright")
+				(field
+					(name "DigiKey") "754-1264-ND")
+				(field
+					(name "Nota") "U1 QH, 5 mm red")
+				(field
+					(name "Footprint") "LED_THT:LED_D5.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "WP7113ID")
+			)
+			(property
+				(name "Fabricante")
+				(value "Kingbright")
+			)
+			(property
+				(name "DigiKey")
+				(value "754-1264-ND")
+			)
+			(property
+				(name "Nota")
+				(value "U1 QH, 5 mm red")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5cda77d1-a827-4b6f-a90f-5b087b7491a4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DS1")
+			(value "HDSP-A153")
+			(footprint "Display_7Segment:HDSP-A151")
+			(fields
+				(field
+					(name "MPN") "HDSP-A153")
+				(field
+					(name "Fabricante") "Broadcom Limited")
+				(field
+					(name "DigiKey") "516-2744-ND")
+				(field
+					(name "Nota") "One digit 7-segment, red, common cathode, 10 pins at 0.2 in row spacing; CC pins 1 and 6 to GND")
+				(field
+					(name "Footprint") "Display_7Segment:HDSP-A151")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Display_Character")
+				(part "HDSP-A153")
+				(description "One digit 7 segment red, common cathode")
+			)
+			(property
+				(name "MPN")
+				(value "HDSP-A153")
+			)
+			(property
+				(name "Fabricante")
+				(value "Broadcom Limited")
+			)
+			(property
+				(name "DigiKey")
+				(value "516-2744-ND")
+			)
+			(property
+				(name "Nota")
+				(value "One digit 7-segment, red, common cathode, 10 pins at 0.2 in row spacing; CC pins 1 and 6 to GND")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "display LED 7-segment")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "HDSP?A151*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "59f0a28c-8752-4161-b161-66cbc9e5357c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "UNO + CHAIN")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "MPN") "PRPC006SAAN-RC")
+				(field
+					(name "Fabricante") "Sullins Connector Solutions")
+				(field
+					(name "DigiKey") "35-PRPC006SAAN-RC-ND")
+				(field
+					(name "Nota") "To the UNO: 1 +5V, 2 SER (D11), 3 RCLK (D8), 4 SRCLK (D12), 5 GND; 6 QH_OUT (U2 QH') to chain a third 74HC595")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "PRPC006SAAN-RC")
+			)
+			(property
+				(name "Fabricante")
+				(value "Sullins Connector Solutions")
+			)
+			(property
+				(name "DigiKey")
+				(value "35-PRPC006SAAN-RC-ND")
+			)
+			(property
+				(name "Nota")
+				(value "To the UNO: 1 +5V, 2 SER (D11), 3 RCLK (D8), 4 SRCLK (D12), 5 GND; 6 QH_OUT (U2 QH') to chain a third 74HC595")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ceadd0b6-3357-415a-8890-86f580afbec4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RN1")
+			(value "8x470")
+			(footprint "Package_DIP:DIP-16_W7.62mm")
+			(fields
+				(field
+					(name "MPN") "4116R-1-471LF")
+				(field
+					(name "Fabricante") "Bourns Inc.")
+				(field
+					(name "DigiKey") "4116R-1-471LF-ND")
+				(field
+					(name "Nota") "8 isolated 470 ohm resistors (16-DIP): (5 - 1.9) / 470 = 6.6 mA per LED, 8 LEDs = 53 mA < 70 mA")
+				(field
+					(name "Footprint") "Package_DIP:DIP-16_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Pack08")
+				(description "8 resistor network, parallel topology")
+			)
+			(property
+				(name "MPN")
+				(value "4116R-1-471LF")
+			)
+			(property
+				(name "Fabricante")
+				(value "Bourns Inc.")
+			)
+			(property
+				(name "DigiKey")
+				(value "4116R-1-471LF-ND")
+			)
+			(property
+				(name "Nota")
+				(value "8 isolated 470 ohm resistors (16-DIP): (5 - 1.9) / 470 = 6.6 mA per LED, 8 LEDs = 53 mA < 70 mA")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R network parallel topology isolated")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "87084509-5342-4054-9077-34110a3d4b77")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RN2")
+			(value "8x470")
+			(footprint "Package_DIP:DIP-16_W7.62mm")
+			(fields
+				(field
+					(name "MPN") "4116R-1-471LF")
+				(field
+					(name "Fabricante") "Bourns Inc.")
+				(field
+					(name "DigiKey") "4116R-1-471LF-ND")
+				(field
+					(name "Nota") "8 isolated 470 ohm resistors for the 7 segments + DP")
+				(field
+					(name "Footprint") "Package_DIP:DIP-16_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Pack08")
+				(description "8 resistor network, parallel topology")
+			)
+			(property
+				(name "MPN")
+				(value "4116R-1-471LF")
+			)
+			(property
+				(name "Fabricante")
+				(value "Bourns Inc.")
+			)
+			(property
+				(name "DigiKey")
+				(value "4116R-1-471LF-ND")
+			)
+			(property
+				(name "Nota")
+				(value "8 isolated 470 ohm resistors for the 7 segments + DP")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R network parallel topology isolated")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "333b3427-ed06-4ec8-827d-ffa26afad8fc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "74HC595")
+			(footprint "Package_DIP:DIP-16_W7.62mm")
+			(fields
+				(field
+					(name "MPN") "SN74HC595N")
+				(field
+					(name "Fabricante") "Texas Instruments")
+				(field
+					(name "DigiKey") "296-1600-5-ND")
+				(field
+					(name "Nota") "Shift register 1 (8 LEDs). SCLS041J: VCC 2-6 V, +-35 mA per output, +-70 mA through VCC or GND; OE to GND, SRCLR to +5V")
+				(field
+					(name "Footprint") "Package_DIP:DIP-16_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "74xx")
+				(part "74HC595")
+				(description "8-bit serial in/out Shift Register 3-State Outputs")
+			)
+			(property
+				(name "MPN")
+				(value "SN74HC595N")
+			)
+			(property
+				(name "Fabricante")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "DigiKey")
+				(value "296-1600-5-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Shift register 1 (8 LEDs). SCLS041J: VCC 2-6 V, +-35 mA per output, +-70 mA through VCC or GND; OE to GND, SRCLR to +5V")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "HCMOS SR 3State")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "07d83f84-4d4a-4cf4-94e1-a1f88f38d190")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "74HC595")
+			(footprint "Package_DIP:DIP-16_W7.62mm")
+			(fields
+				(field
+					(name "MPN") "SN74HC595N")
+				(field
+					(name "Fabricante") "Texas Instruments")
+				(field
+					(name "DigiKey") "296-1600-5-ND")
+				(field
+					(name "Nota") "Shift register 2 (7-segment display), SER fed from U1 QH' (daisy chain)")
+				(field
+					(name "Footprint") "Package_DIP:DIP-16_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "74xx")
+				(part "74HC595")
+				(description "8-bit serial in/out Shift Register 3-State Outputs")
+			)
+			(property
+				(name "MPN")
+				(value "SN74HC595N")
+			)
+			(property
+				(name "Fabricante")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "DigiKey")
+				(value "296-1600-5-ND")
+			)
+			(property
+				(name "Nota")
+				(value "Shift register 2 (7-segment display), SER fed from U1 QH' (daisy chain)")
+			)
+			(property
+				(name "Sheetname")
+				(value "ShiftBoard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ShiftBoard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "HCMOS SR 3State")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a4c152e-5db7-4802-8a67-e8c43efdff6d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "74xx")
+			(part "74HC595")
+			(description "8-bit serial in/out Shift Register 3-State Outputs")
+			(docs "http://www.ti.com/lit/ds/symlink/sn74hc595.pdf")
+			(footprints
+				(fp "DIP*W7.62mm*")
+				(fp "SOIC*3.9x9.9mm*P1.27mm*")
+				(fp "TSSOP*4.4x5mm*P0.65mm*")
+				(fp "SOIC*5.3x10.2mm*P1.27mm*")
+				(fp "SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74HC595")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/sn74hc595.pdf")
+				(field
+					(name "Description") "8-bit serial in/out Shift Register 3-State Outputs")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "QB")
+					(type "tri_state")
+				)
+				(pin
+					(num "2")
+					(name "QC")
+					(type "tri_state")
+				)
+				(pin
+					(num "3")
+					(name "QD")
+					(type "tri_state")
+				)
+				(pin
+					(num "4")
+					(name "QE")
+					(type "tri_state")
+				)
+				(pin
+					(num "5")
+					(name "QF")
+					(type "tri_state")
+				)
+				(pin
+					(num "6")
+					(name "QG")
+					(type "tri_state")
+				)
+				(pin
+					(num "7")
+					(name "QH")
+					(type "tri_state")
+				)
+				(pin
+					(num "8")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "QH'")
+					(type "output")
+				)
+				(pin
+					(num "10")
+					(name "~{SRCLR}")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "SRCLK")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "RCLK")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "~{OE}")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "SER")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "QA")
+					(type "tri_state")
+				)
+				(pin
+					(num "16")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x06")
+			(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x06")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R_Pack08")
+			(description "8 resistor network, parallel topology")
+			(footprints
+				(fp "DIP*")
+				(fp "SOIC*")
+				(fp "R*Array*Concave*")
+				(fp "R*Array*Convex*")
+			)
+			(fields
+				(field
+					(name "Reference") "RN")
+				(field
+					(name "Value") "R_Pack08")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "8 resistor network, parallel topology")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "R1.1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "R2.1")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "R3.1")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "R4.1")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "R5.1")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "R6.1")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "R7.1")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "R8.1")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "R8.2")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "R7.2")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "R6.2")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "R5.2")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "R4.2")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "R3.2")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "R2.2")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "R1.2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Display_Character")
+			(part "HDSP-A153")
+			(description "One digit 7 segment red, common cathode")
+			(docs "https://docs.broadcom.com/docs/AV02-2553EN")
+			(footprints
+				(fp "HDSP?A151*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "HDSP-A153")
+				(field
+					(name "Footprint") "Display_7Segment:HDSP-A151")
+				(field
+					(name "Datasheet") "https://docs.broadcom.com/docs/AV02-2553EN")
+				(field
+					(name "Description") "One digit 7 segment red, common cathode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CC")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "F")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "E")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "D")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "CC")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "DP")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "C")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "A")
+					(type "input")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "74xx")
+			(uri "${KICAD10_SYMBOL_DIR}/74xx.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Display_Character")
+			(uri "${KICAD10_SYMBOL_DIR}/Display_Character.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "~{SRCLR}_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "VCC_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "~{SRCLR}_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "VCC_16")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "CHAIN")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "QH'_9")
+				(pintype "output")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "SER_14")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DS1")
+				(pin "1")
+				(pinfunction "CC_1")
+				(pintype "input")
+			)
+			(node
+				(ref "DS1")
+				(pin "6")
+				(pinfunction "CC_6")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "~{OE}_13")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "~{OE}_13")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "8")
+				(pinfunction "R8.1_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "7")
+				(pinfunction "R7.1_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "6")
+				(pinfunction "R6.1_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D4-A)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "5")
+				(pinfunction "R5.1_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(D5-A)")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "4")
+				(pinfunction "R4.1_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(D6-A)")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "3")
+				(pinfunction "R3.1_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(D7-A)")
+			(class "Default")
+			(node
+				(ref "D7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "2")
+				(pinfunction "R2.1_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(D8-A)")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RN1")
+				(pin "1")
+				(pinfunction "R1.1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(DS1-A)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "10")
+				(pinfunction "A_10")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "8")
+				(pinfunction "R8.1_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(DS1-B)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "9")
+				(pinfunction "B_9")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "7")
+				(pinfunction "R7.1_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(DS1-C)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "8")
+				(pinfunction "C_8")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "6")
+				(pinfunction "R6.1_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(DS1-D)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "5")
+				(pinfunction "D_5")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "5")
+				(pinfunction "R5.1_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(DS1-DP)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "7")
+				(pinfunction "DP_7")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "1")
+				(pinfunction "R1.1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(DS1-E)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "4")
+				(pinfunction "E_4")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "4")
+				(pinfunction "R4.1_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(DS1-F)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "2")
+				(pinfunction "F_2")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "3")
+				(pinfunction "R3.1_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(DS1-G)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "3")
+				(pinfunction "G_3")
+				(pintype "input")
+			)
+			(node
+				(ref "RN2")
+				(pin "2")
+				(pinfunction "R2.1_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(RN1-R1.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "16")
+				(pinfunction "R1.2_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "QH_7")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(RN1-R2.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "15")
+				(pinfunction "R2.2_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "QG_6")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(RN1-R3.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "14")
+				(pinfunction "R3.2_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "QF_5")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(RN1-R4.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "13")
+				(pinfunction "R4.2_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "QE_4")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(RN1-R5.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "12")
+				(pinfunction "R5.2_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "QD_3")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(RN1-R6.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "11")
+				(pinfunction "R6.2_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "QC_2")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(RN1-R7.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "10")
+				(pinfunction "R7.2_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "QB_1")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(RN1-R8.2)")
+			(class "Default")
+			(node
+				(ref "RN1")
+				(pin "9")
+				(pinfunction "R8.2_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "QA_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(RN2-R1.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "16")
+				(pinfunction "R1.2_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "QH_7")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(RN2-R2.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "15")
+				(pinfunction "R2.2_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "QG_6")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(RN2-R3.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "14")
+				(pinfunction "R3.2_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "QF_5")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(RN2-R4.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "13")
+				(pinfunction "R4.2_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "QE_4")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(RN2-R5.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "12")
+				(pinfunction "R5.2_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "QD_3")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(RN2-R6.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "11")
+				(pinfunction "R6.2_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "QC_2")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(RN2-R7.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "10")
+				(pinfunction "R7.2_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "QB_1")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(RN2-R8.2)")
+			(class "Default")
+			(node
+				(ref "RN2")
+				(pin "9")
+				(pinfunction "R8.2_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "QA_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "36")
+			(name "QH_OUT")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "QH'_9")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "37")
+			(name "RCLK")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "RCLK_12")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "RCLK_12")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "38")
+			(name "SER")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "SER_14")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "39")
+			(name "SRCLK")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "SRCLK_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "SRCLK_11")
+				(pintype "input")
+			)
+		)
+	)
+)
