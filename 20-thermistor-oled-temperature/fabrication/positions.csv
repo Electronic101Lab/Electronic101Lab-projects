@@ -1,0 +1,9 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","100nF","C_Disc_D5.0mm_W2.5mm_P2.50mm",25.000000,-7.000000,0.000000,top
+"C2","100nF","C_Disc_D5.0mm_W2.5mm_P2.50mm",36.000000,-5.000000,0.000000,top
+"D1","Red","LED_D5.0mm",22.000000,-24.000000,0.000000,top
+"J1","UNO","PinHeader_1x06_P2.54mm_Vertical",4.000000,-6.000000,0.000000,top
+"J2","OLED","PinHeader_1x04_P2.54mm_Vertical",47.000000,-5.000000,0.000000,top
+"R1","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",13.000000,-7.000000,0.000000,top
+"R2","330","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",11.000000,-24.000000,0.000000,top
+"TH1","NTC 10k","C_Disc_D3.0mm_W2.0mm_P2.50mm",44.000000,-28.000000,0.000000,top
